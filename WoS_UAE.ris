@@ -1,0 +1,91 @@
+﻿TY  - JOUR
+AU  - Malik, SS
+AU  - Sadaiappan, B
+AU  - Hassan, AA
+AU  - Shah, IL
+AU  - Elangovan, S
+AU  - Mundra, S
+TI  - Environmental Footprint of Antibiotics: A Multi-Source Investigation of Wastewater Systems in UAE
+T2  - ANTIBIOTICS-BASEL
+AB  - Background/Objectives: Antibiotic resistance is a growing global health threat, requiring comprehensive investigations into the occurrence, distribution, and diversity of antibiotics across environmental systems. This study aimed to examine the distribution and prevalence of commonly used antibiotics in various wastewater sources across the United Arab Emirates (UAE), providing insights into potential environmental reservoirs contributing to antimicrobial resistance dissemination. Methods: Wastewater samples were collected from the outlets of three hospitals, three residential communities, and the influent and return activated sludge of two wastewater treatment plants. Samples were prepared using solid-phase extraction (SPE) and analyzed via liquid chromatography-mass spectrometry (LC-MS/MS) to quantify antibiotic concentrations and compare their distribution among sources. Results: Significant variations were observed in antibiotic concentrations across the different wastewater sources. Ciprofloxacin concentrations were highest in hospital wastewater, reaching up to 247.9 ng/mL, while cefuroxime and vancomycin ranged between 0.2 and 10.9 ng/mL across samples. Clindamycin was notably prevalent in wastewater treatment plant samples (up to 10.9 ng/mL), whereas vancomycin and cefuroxime were dominant in residential community samples, reflecting diverse antibiotic usage patterns and persistence in treatment systems. Conclusions: The findings reveal substantial antibiotic contamination in United Arab Emirates wastewater systems, underscoring the need for ongoing surveillance and regulatory measures. Continuous monitoring, coupled with effective wastewater treatment and antibiotic stewardship strategies, is critical to mitigating the environmental spread of antimicrobial resistance and safeguarding public and environmental health.
+SN  - 2079-6382
+DA  - NOV 2
+PY  - 2025
+VL  - 14
+IS  - 11
+C7  - 1105
+DO  - 10.3390/antibiotics14111105
+AN  - WOS:001623401900001
+ER  -
+
+TY  - JOUR
+AU  - Giwa, A
+AU  - Hasan, SW
+TI  - Theoretical investigation of the influence of operating conditions on the treatment performance of an electrically-induced membrane bioreactor
+T2  - JOURNAL OF WATER PROCESS ENGINEERING
+AB  - This study aimed at investigating the impact of operating conditions on the treatment performance of an alternative method of wastewater treatment. The investigations were carried out in a hybrid reactor which combined simultaneous biodegradation of organic pollutants through microorganisms, membrane filtration through a submerged microfiltration (MF) membrane, and electrocoagulation process via application of electric field intermittently supplied. The theoretical investigations included mathematical modelling to determine the impact of the variations of process parameters such as current density (CD), hydraulic retention time (HRT), sludge retention time (SRT) and pore diameter of anode (dp) on the mixed liquor volatile suspended solids (MLVSS), and the removal of chemical oxygen demand (COD), total nitrogen (TN), total phosphorus (TP), iron (Fe), nickel (Ni), and chromium (Cr) from raw municipal wastewater directly supplied from the main sewer (without pre or primary treatment) at Masdar City, Abu Dhabi, United Arab Emirates. CD was varied between 5 and 20 A/m(2) with a step size of 10 A/m(2) ; HRT was varied by changing the influent flow rate between 20 and 50 L/d with a step size of 10 L/d; SRT was changed from 5 to 20 d using a step size of 5 d; and dp was changed from 0.2 to 0.5 cm. It was observed from the theoretical results obtained that the removal of COD, TN, and TP from the wastewater was favored in the hybrid unit by increasing the CD or HRT and decreasing the porosity of anode. (C) 2015 Elsevier Ltd. All rights reserved.
+SN  - 2214-7144
+DA  - JUN
+PY  - 2015
+VL  - 6
+SP  - 72
+EP  - 82
+DO  - 10.1016/j.jwpe.2015.03.004
+AN  - WOS:000431372800009
+ER  -
+
+TY  - JOUR
+AU  - Hasan, SW
+AU  - Ibrahim, Y
+AU  - Daou, M
+AU  - Kannout, H
+AU  - Jan, NL
+AU  - Lopes, A
+AU  - Alsafar, H
+AU  - Yousef, AF
+TI  - Detection and quantification of SARS-CoV-2 RNA in wastewater and treated effluents: Surveillance of COVID-19 epidemic in the United Arab Emirates
+T2  - SCIENCE OF THE TOTAL ENVIRONMENT
+AB  - Testing SARS-CoV-2 viral loads in wastewater has recently emerged as a method of tracking the prevalence of the virus and an early-warning tool for predicting outbreaks in the future. This study reports SARS-CoV-2 viral load in wastewater influents and treated effluents of 11 wastewater treatment plants (WWTPs), as well as untreated wastewater from 38 various locations, in the United Arab Emirates (UAE) in May and June 2020. Composite samples collected over twenty-four hours were thermally deactivated for safety, followed by viral concentration using ultrafiltration, RNA extraction using commercially available kits, and viral quantification using FT-qPCR. Furthermore, estimates of the prevalence of SARS-CoV-2 infection in different regions were simulated using Monte Carlo. Results showed that the viral load in wastewater influents from these WWTPs ranged from 7.50E+02 to over 3.40E+04 viral gene copies/L with some plants having no detectable viral RNA by RT-qPCR. The virus was also detected in 85% of untreated wastewater samples taken from different locations across the country, with viral loads in positive samples ranging between 2.86E+02 and over 2.90E+04 gene copies/L It was also observed that the precautionary measures implemented by the UAE government correlated with a drop in the measured viral load in wastewater samples, which were in line with the reduction of COVID-19 cases reported in the population. Importantly, none of the 11 WWTPs' effluents tested positive during the entire sampling period, indicating that the treatment technologies used in the UAE are efficient in degrading SARS-CoV-2, and confirming the safety of treated re-used water in the country. SARS-CoV-2 wastewater testing has the potential to aid in monitoring or predicting an outbreak location and can shed light on the extent viral spread at the community level. (C) 2020 Elsevier B.V. All rights reserved.
+SN  - 0048-9697
+SN  - 1879-1026
+DA  - APR 10
+PY  - 2021
+VL  - 764
+C7  - 142929
+DO  - 10.1016/j.scitotenv.2020.142929
+AN  - WOS:000614249600108
+ER  -
+
+TY  - JOUR
+AU  - Sherief, M
+AU  - Hassan, AA
+TI  - The Impact of Wastewater Quality and Flow Characteristics on H2S Emissions Generation: Statistical Correlations and an Artificial Neural Network Model
+T2  - WATER
+AB  - Hydrogen sulfide (H2S) is a naturally occurring, highly toxic gas that is formed from the decomposition of sulfur compounds. H2S is a common source of concrete and metal corrosion that results in huge economic losses in wastewater collection and treatment plants. Hence, it is necessary to analyze H2S generation and emission. H2S concentrations were measured at the Al-Saad wastewater treatment plant in the United Arab Emirates. Wastewater samples were collected, and water quality parameters were characterized in the laboratory. Simultaneously, flow characteristics, humidity, headspace airflow, and temperature were measured onsite. A neural network model to predict H2S emissions was formulated using significant parameters. It was observed that flowrate, velocity, sulfate, and total sulfur had a similar cyclic pattern throughout the sampling events. The temperature, humidity, total sulfur, and depth of wastewater were identified as the most important parameters influencing H2S emissions through correlation analysis. The neural model validation and testing had an R value of 0.9. The training had an R value of 0.8. The model provided an accuracy of 80% for the prediction of H2S concentration in wastewater treatment plants. The accuracy can be improved by increasing the data. The model is limited to its applicability in the prediction of H2S emissions under conditions similar to the inlet of a wastewater treatment plant.
+SN  - 2073-4441
+DA  - MAR
+PY  - 2022
+VL  - 14
+IS  - 5
+C7  - 791
+DO  - 10.3390/w14050791
+AN  - WOS:000771241200001
+ER  -
+
+TY  - JOUR
+AU  - Chowdhury, RK
+AU  - Abaya, JS
+AU  - Tsiksi, T
+AU  - Mohamed, MM
+TI  - Greywater Quality Changes in Laboratory Scale Vegetative Biofiltration Prototypes
+T2  - JOURNAL OF WATER MANAGEMENT MODELING
+AB  - Greywater recycling and reuse is becoming a popular choice in many water-scarce regions. Greywater is the largest component of domestic indoor wastewater. However, in many arid regions, including the United Arab Emirates (UAE), this unconventional resource is under-utilized. Although, traditionally, a biofiltration system operates using stormwater, findings have shown that the operation of biofiltration systems in arid regions can be successful using greywater. This research endeavors to assess how the quality of the effluent from a biofiltration system changes with different vegetation, both native and introduced to the arid region (UAE). The prototype biofilters, planted with twelve ornamental plant species, were irrigated daily with an equal amount of synthetic greywater and the water quality parameters were monitored on a weekly basis. Analysis of variance (ANOVA) was performed in order to statistically evaluate the consistency of results between the three replicates of each of the twelve species and, subsequently, the variation of treatment effectiveness among the twelve species with respect to eight water quality parameters. Most of the plants show a high degree of consistency between replicates; however, significant differences were observed across the selected plant species. The species Ficus nitida and Canna indica performed well in reducing pH. Except in the earlier stages of the experiment, all the systems were found to reduce turbidity by almost 100%. Overall, it was observed that Ficus nitida, Canna indica and Pennisetum setaceum performed well to improve greywater quality in the biofiltration columns.
+SN  - 2292-6062
+DA  - DEC 21
+PY  - 2017
+VL  - 26
+C7  - C434
+DO  - 10.14796/JWMM.C434
+AN  - WOS:000438524900001
+ER  -
+

@@ -1,0 +1,70 @@
+﻿TY  - JOUR
+AU  - Al-Asheh, S
+AU  - Mjalli, FS
+AU  - Alfadala, HE
+TI  - Forecasting Influent-Effluent Wastewater Treatment Plant Using Time Series Analysis and Artificial Neural Network Techniques
+T2  - CHEMICAL PRODUCT AND PROCESS MODELING
+AB  - We consider the problem of predicting the future behavior of wastewater treatment plant quality indicators by creating prediction models using historical plant data. One of the main aims of this work is to be able to predict plant operational situations in advance so that corrective actions can be taken in time. Sets of historical plant data, such as BOD, COD and TSS were collected for a local wastewater treatment plant in Doha, the capital of the State of Qatar. These variables characterize the performance of any wastewater treatment plant and can be considered as quality indicators of the plant performance. Data were collected over a period of 4 years for the influent and effluent streams of the station. The plant influent and effluent predictions were performed using different techniques. These include time-series analysis, where the ARIMA (Autoregressive Integrated Moving Average) model was implemented in this case, and two Artificial Neural Networks (ANN) algorithms, namely Adaptive Linear Neuron networks (ADALINE) and Multi-layer Feedforward (ML-FF) neural networks. The predictions from the three techniques were presented and compared. The ML-FF model predictions proved to be more reliable than that of the equivalent ARIMA predictions followed by the ADALINE predictions, particularly for the finial effluent stream variables.
+SN  - 1934-2659
+SN  - 2194-6159
+DA  - MAY
+PY  - 2007
+VL  - 2
+IS  - 3
+C7  - 3
+DO  - 10.2202/1934-2659.1063
+AN  - WOS:000214090200003
+ER  -
+
+TY  - JOUR
+AU  - Saththasivam, J
+AU  - El-Malah, SS
+AU  - Gomez, TA
+AU  - Jabbar, KA
+AU  - Remanan, R
+AU  - Krishnankutty, AK
+AU  - Ogunbiyi, O
+AU  - Rasool, K
+AU  - Ashhab, S
+AU  - Rashkeev, S
+AU  - Bensaad, M
+AU  - Ahmed, AA
+AU  - Mohamoud, YA
+AU  - Malek, JA
+AU  - Abu Raddad, LJ
+AU  - Jeremijenko, A
+AU  - Abu Halaweh, HA
+AU  - Lawler, J
+AU  - Mahmoud, KA
+TI  - COVID-19 (SARS-CoV-2) outbreak monitoring using wastewater-based epidemiology in Qatar
+T2  - SCIENCE OF THE TOTAL ENVIRONMENT
+AB  - Raw municipal wastewater from five wastewater treatment plants representing the vast majority of the Qatar population was sampled between the third week of June 2020 and the end of August 2020, during the period of declining cases after the peak of the first wave of infection in May 2020. The N1 region of the SARS-CoV-2 genome was used to quantify the viral load in the wastewater using RT-qPCR. The trend in Ct values in the wastewater samples mirrored the number of new daily positive cases officially reported for the country, confirmed by RT-qPCR testing of naso-pharyngeal swabs. SARS-CoV-2 RNA was detected in 100% of the influent wastewater samples (7889 +/- 1421 copy/L - 542,056 +/- 25,775 copy/L, based on the N1 assay). A mathematical model for wastewater-based epidemiology was developed and used to estimate the number of people in the population infected with COVID-19 from the N1 Ct values in the wastewater samples. The estimated number of infected population on any given day using the wastewater-based epidemiology approach declined from 542,313 +/- 51,159 to 31,181 +/- 3081 over the course of the sampling period, which was significantly higher than the officially reported numbers. However, seroprevalence data from Qatar indicates that diagnosed infections represented only about 10% of actual cases. The model estimates were lower than the corrected numbers based on application of a static diagnosis ratio of 10% to the RT-qPCR identified cases, which is assumed to be due to the difficulty in quantifying RNA losses as a model term. However, these results indicate that the presented WBE modeling approach allows for a realistic assessment of incidence trend in a given population, with a more reliable estimation of the number of infected people at any given point in time than can be achieved using human biomonitoring alone. (c) 2021 The Author(s). Published by Elsevier B.V. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+SN  - 0048-9697
+SN  - 1879-1026
+DA  - JUN 20
+PY  - 2021
+VL  - 774
+C7  - 145608
+DO  - 10.1016/j.scitotenv.2021.145608
+C6  - FEB 2021
+AN  - WOS:000641160800017
+ER  -
+
+TY  - JOUR
+AU  - Al-Maadheed, S
+AU  - Goktepe, I
+AU  - Latiff, ABA
+AU  - Shomar, B
+TI  - Antibiotics in hospital effluent and domestic wastewater treatment plants in Doha, Qatar
+T2  - JOURNAL OF WATER PROCESS ENGINEERING
+AB  - Wastewater samples were collected from the main hospital's effluent (HWW), influents and effluents of the old wastewater treatment plant (OWWTP) built in 1990 and the new one (NWWTP) built in 2010 located in Doha, Qatar. Analytical methods were optimized to determine the concentrations of eight selected antibiotics (ABs): penicillin, amoxicillin, gentamicin, ciprofloxacin, tetracycline, erythromycin, metronidazole, and clavulanic acid. Samples were prepared through automated solid phase extraction (SPE) before analysis using liquid chromatography - mass spectrometry (LC-MS) with positive ion electrospray. Among the eight target compounds tested, recoveries were obtained in the range of 47.5-98%. The highest concentration of metronidazole and ciprofloxacin were detected in the HWW at levels of 5.46 mu g/L and 1.99 mu g/L, respectively. In effluents samples collected from both WWTPs, clavulanic acid was the most prominent compound at concentration of 84.74 mu g/L. The highest concentration of erythromycin (7.20 mu g/L) was detected in the influent sample collected from OWWTP. Amoxicillin, penicillin, and erythromycin were below the detection limit (0.1 mu g/L). There was a significant statistical correlation between the concentrations of most of the studied antibiotics. Ciprofloxacin was highly correlated with erythromycin, clavulanic acid, and metronidazole in all influent samples, whereas the concentration of erythromycin was highly correlated with those of amoxicillin, ciprofloxacin, tetracycline and penicillin in all effluent samples. No significant difference (P >= 0.05) was found between concentrations of the targeted antibiotics in the NWWTP and OWWTP. Generally, both treatment plants showed effective removal rates (99.44%) of penicillin and metronidazole. However, clavulanic acid and ciprofloxacin were not removed from the effluent of either plant, even though the effluent passed through the ultrafiltration stage in the new WWTP. The findings reveal that HWW is not the only source of ABs in wastewater but direct disposal onto the sewer system could be the major source. The study calls for further investigation of additional pharmaceuticals and other emerging contaminants in the wastewater of Qatar as well as their metabolites and biodegradation products as well as application of advanced treatment technologies for highest removal rate and safe water reuse options.
+SN  - 2214-7144
+DA  - APR
+PY  - 2019
+VL  - 28
+SP  - 60
+EP  - 68
+DO  - 10.1016/j.jwpe.2019.01.005
+AN  - WOS:000460079100008
+ER  -
+

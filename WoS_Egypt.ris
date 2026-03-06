@@ -1,0 +1,886 @@
+﻿TY  - JOUR
+AU  - Hassan, HH
+TI  - Machine learning application in municipal wastewater treatment to enhance the performance of a sequencing batch reactor wastewater treatment plant
+T2  - ENVIRONMENTAL SCIENCE-ADVANCES
+AB  - Municipal wastewater treatment plants (WWTPs) with sequencing batch reactors (SBRs) face many challenges due to organic shock load (OSL) flocculation caused by population growth and industrialization. Guaranteeing that effluent quality remains within regulatory limits is vital for environmental protection and public health. Using conventional methods for managing variations in OSL faces a lot of difficulties, specifically when it comes to accurately predicting the effluent quality that complies with regulatory standards. This study addressed this by integrating a machine learning (ML) model, to anticipate how varying OSL can affect the effluent quality of an operational SBR WWTP located in Egypt. The novelty of this research lies in using ML to predict the system's performance when applied to different OSL scenarios, showing a dynamic method for SBR optimization operations. Initial trials with OSL values of 2x and 1.6x the actual influent levels resulted in non-compliance with regulatory standards, whereas the optimal OSL was determined to be 1.3x. The study illustrates that the incorporation of ML into the process results in superior plant performance and greater decision-making amid variable settings, presenting an innovative approach for employing data-driven models in municipal wastewater treatment, and yielding fresh perspectives on the improvement of WWTP operations.
+SN  - 2754-7000
+DA  - JAN 13
+PY  - 2025
+VL  - 4
+IS  - 1
+SP  - 125
+EP  - 132
+DO  - 10.1039/d4va00285g
+C6  - OCT 2024
+AN  - WOS:001347602400001
+ER  -
+
+TY  - JOUR
+AU  - Ibrahim, S
+AU  - El-Liethy, MA
+AU  - Abia, ALK
+AU  - Abdel-Gabbar, M
+AU  - Al Zanaty, AM
+AU  - Kamel, MM
+TI  - Design of a bioaugmented multistage biofilter for accelerated municipal wastewater treatment and deactivation of pathogenic microorganisms
+T2  - SCIENCE OF THE TOTAL ENVIRONMENT
+AB  - Biological treatment of municipal wastewater for reuse in irrigation is highly required, especially with the current global financial and water shortage crises. Bioaugmentation is a simple and cost-effective technology which could be a useful tool in alleviating this challenge. Thus, this study aimed to enhance the biological treatment of municipal wastewater using a bioaugmented substance supplemented in a three-stages bio-filter consisting of a sedimentation step followed by gravel biofiltration and then sand biofiltration at a laboratory scale. Also, a toxicity assay, the antimicrobial effect of the bioaugmented substance against pathogenic microorganisms, and identification of the synergistic effect of the bacterial consortium involved in the bioaugmented substance were studied. The bioaugmented substance was nontoxic and had an antimicrobial effect against the tested potentially pathogenic microorganisms (Escherichia coli, Pseudomonas aeruginosa, Listeria monocytogenes, Staphylococcus aureus, and Candida albicans). The minimum effective concentration of the bioaugmented substance for organic, inorganic and microbial pollutants removal from high strength wastewater was 2.5 ppm with a contact time of 6-8 h. The removal efficiencies of H2S, COD, BOD5, total solids (TS), total dissolved solids, total suspended solids, ammonia, nitrate, phosphorus, and oil and grease reached 85, 93.4, 83.5, 37, 49.2, 93.4, 100, 55.7, 76.6 and 76.6%, respectively in the treated effluent after sand biofiltration. The physicochemical parameters of the treated wastewater effluent were below the Egyptian recommended limits (Law 84/1984) for use in irrigation. However, COD and BOD values were 90.33 and 38.46 mgO(2)/L, respectively, and were still above the regulations (COD <= 60 and BOD <= 20). The high fecal coliforms count in the wastewater influent (8.4 x 10(8) MPN-index/100 mL) were 95.1% removed after the sedimentation stage, and 99.99% removal was achieved after gravel and sand biofiltration. Thus, this study successfully designed a bioaugmented multistage biofiltration system for the effective removal of pollutants from wastewater, especially in resource-limited areas. (C) 2019 Elsevier B.V. All rights reserved.
+SN  - 0048-9697
+SN  - 1879-1026
+DA  - FEB 10
+PY  - 2020
+VL  - 703
+C7  - 134786
+DO  - 10.1016/j.scitotenv.2019.134786
+AN  - WOS:000505924300047
+ER  -
+
+TY  - JOUR
+AU  - Gad, MA
+AU  - Al-Herrawy, AZ
+TI  - Prevalence of Cystoisospora belli in Wastewater Treatment Plants in Sharkeya, Egypt
+T2  - ASIAN JOURNAL OF WATER ENVIRONMENT AND POLLUTION
+AB  - Discharge of untreated or insufficient treated wastewater may result in water borne Cystoisospora belli outbreaks. Influent and effluent wastewater samples from two different wastewater treatment plants (WWTPs) were collected monthly for the detection of Cystoisospora belli using centrifugal concentration and purification by zinc sulphate floatation, followed by molecular detection using real-time PCR. Results showed that the prevalence rates of Cystoisospora belli in influents and effluents of WWTPs were 14.5% and 6.2%, respectively. The removal rates of Cystoisospora belli oocysts in WWTP (A) utilizing activated sludge and WWTP (B) using trickling filter were 66.7% and 50%, respectively. There was no significant difference between removal of Cystoisospora belli in WWTP (A) and WWTP (B). The prevalence rates of Cystoisospora belli oocysts in raw and finally treated wastewater of WWTP (A) were 12.5% and 4.2%, respectively, while their prevalence rates in raw and treated wastewater of WWTP (B) were 16.7% and 8.3%, respectively. In conclusion, further studies are needed to clear the actual prevalence of Cystoisospora belli in the environment.
+SN  - 0972-9860
+SN  - 1875-8568
+PY  - 2019
+VL  - 16
+IS  - 1
+SP  - 9
+EP  - 13
+DO  - 10.3233/AJW190002
+AN  - WOS:000457825200003
+ER  -
+
+TY  - JOUR
+AU  - Ewida, AYI
+AU  - Khalil, MS
+AU  - Mahmoud, AMA
+TI  - Impact of Domestic Wastewater Treatment Plants on the Quality of Shallow Groundwater in Qalyubia, Egypt; Discrimination of Microbial Contamination Source Using Box-PCR
+T2  - EGYPTIAN JOURNAL OF BOTANY
+AB  - MUNICIPAL sewage, septic tanks, fertilizers, animal feedlots and irrigation wastewater are the common sources of groundwater pollution in rural areas. Sedimentation pools of wastewater treatment plants are possibly suggested to be another source of pollution. Two wastewater treatment plants located at Qalyubia governorate named Qalyub (QWTP) and Shubra Al-khayma (SHWTP) were selected to carry out the present study; two samples from influent and effluent were collected seasonally from both plants. Furthermore, 6 groundwater samples were collected from nearby rural houses of both plants. The physicochemical and microbiological properties were evaluated for all samples. Moreover, Box-PCR for 12 strains isolated from wastewater and groundwater at Qalyub district was carried out. Water quality assessment studies proven that the effectiveness of the two wastewater treatment plants under investigation is questionable, especially QWTP. The percentages of removing of TSS, COD, BOD, ammonia, total coliform and fecal coliform counts were 87, 74, 88, 66, 94 and 89%, respectively, for QWTP, and 85, 89, 93, 86, 94 and 83%, respectively, for SHWTP. The groundwater at Qalyub district was contaminated with Mn, Fe, ammonia, BOD, coliform bacteria, fecal streptococci, E. coli, Aerumonas hydrophilla and Pseudomonas aeruginosea, while the groundwater at Shubra Al-khayma district was contaminated with Mn, coliform bacteria, fecal streptococci and P. aeruginosea. Microbial and chemical evaluation of groundwater, as well as, Box-PCR results proven that, the contamination of the tested groundwater might be of other source than water treatment plants.
+SN  - 0375-9237
+SN  - 2357-0350
+DA  - SPR
+PY  - 2021
+VL  - 61
+IS  - 1
+SP  - 127
+EP  - 139
+DO  - 10.21608/ejbo.2020.30986.1505
+AN  - WOS:000640422500009
+ER  -
+
+TY  - JOUR
+AU  - Mahgoub, S
+AU  - Samaras, P
+AU  - Abdelbasit, H
+AU  - Abdelfattah, H
+TI  - Seasonal variation in microbiological and physicochemical characteristics of municipal wastewater in Al- Sharqiya province, Egypt ( case study)
+T2  - DESALINATION AND WATER TREATMENT
+CP  - International Conference ADATPtoCLIMATE
+AB  - This study was conducted to evaluate the changes in microbiological, physical and chemical quality in wastewater during treatment operations of 17 wastewater treatment plants (WTPs) in cold and hot climate over a one-year period and to evaluate the quality of wastewater in drainages that discharges from these WTPs distributed in the province of Al-Sharqiya, in Egypt, in order to examine their potential environmental impacts and assess their disposal options. Total bacterial count (TBC), total yeasts count (TYC), total Candida count (TCC), total coliform count (TCFC), total Escherichia coli (TEC) and total Salmonella and Shigella (TSSC) counts were analysed in several samples subjected to various treatment processes sequentially, including untreated wastewater (UW), aeration treatment wastewater, oxidation treatment wastewater, anaerobic treatment wastewater and effluent (treated) wastewater (TW). Physicochemical parameters (temperature, pH, total suspended solids (TSS), total dissolved solids (TDS), biochemical oxygen demand (BOD), chemical oxygen demand (COD), nitrates (NO3-), sulphites (SO4-) and oil mg/l values of UW and TW in the WTPs) were examined in samples collected in different seasons. The results revealed that the influent wastewater was heavily contaminated with cultivable bacteria and inorganic and organic substances. Coliform bacteria were important indicators of pathogenic bacteria concentration reduction during the various wastewater processes; however, no correlation was found to Candida contamination. The TBC, TYC, TCC, TCFC, TEC and TSSC were significantly decreased (p<0.05) in treated water, and the maximum removal of TBC (60%), TYMC (59%), TCC (75%), TCFC (77%), TEC (75%) and TSSC (74%) took place during treatment resulting in an effluent of high quality. Moreover, TSS, TDS, BOD, COD, sulphite, nitrate and oil levels were significantly reduced (p<0.05) in the effluent, resulting in maximum removal of pH (6%), BOD (90%), COD (89%), TSS (88%) and SO4 (86%), obtained at the effluent. The results indicated that the treatment plants had a significant role in the control of pollution load from microbial, organic and inorganic pollution at the province of Al-Sharqiya, Egypt. Furthermore, microbiological parameters are essential for monitoring the appropriate WTPs operation, while Candida might be a significant indicator of effluent microbiological quality.
+SN  - 1944-3994
+SN  - 1944-3986
+DA  - JAN 26
+PY  - 2016
+VL  - 57
+IS  - 5
+SP  - 2355
+EP  - 2364
+DO  - 10.1080/19443994.2015.1012342
+AN  - WOS:000367433900045
+ER  -
+
+TY  - JOUR
+AU  - Ali, OS
+AU  - Hozayen, WG
+AU  - Almutairi, AS
+AU  - Edris, SA
+AU  - Abulfaraj, AA
+AU  - Ouf, AA
+AU  - Mahmoud, HM
+TI  - Metagenomic Analysis Reveals the Fate of Antibiotic Resistance Genes in a Full-Scale Wastewater Treatment Plant in Egypt
+T2  - SUSTAINABILITY
+AB  - Wastewater treatment plants (WWTPs) are recognized as hotspots for the dissemination of antibiotic resistance genes (ARGs) and antibiotic-resistant bacteria (ARBs) in the environment. Our study utilized a high-throughput sequencing-based metagenomic analysis approach to compare the ARG abundance profiles of the raw sewage, treated effluent and activated sludge samples from a full-scale WWTP in Egypt. In addition, the difference in microbial community composition due to the treatment process was assessed. As a result, 578 ARG subtypes (resistance genes) belonging to 18 ARG types (antibiotic resistance classes) were identified. ARGs encoding for resistance against multidrug, aminoglycoside, bacitracin, beta-lactam, sulfonamide, and tetracycline antibiotics were the most abundant types. The total removal efficiency percentage of ARGs in the WWTP was found to be 98% however, the ARG persistence results indicated that around 68% of the ARGs in the influent could be found in the treated effluent. This finding suggests that the treated wastewater poses a potential risk for the ARG dissemination in bacterial communities of the receiving water bodies via horizontal gene transfer (HGT). The community composition at phylum level showed that Proteobacteria, Bacteroidetes, Firmicutes, and Actinobacteria were the most abundant phyla in all datasets. Although the relative abundance of several pathogenic bacteria in the influent declined to less than 1% in the effluent, the taxonomic assignments at species level for the effluent and sludge metagenomes demonstrated that clinically important pathogens such as Escherichia coli, Klebsiella pneumonia, and Aeromonas caviae were present. Overall, the results of this study would hopefully enhance our knowledge about the abundance profiles of ARGs and their fate in different wastewater treatment compartments that have never been examined before.</p>
+SN  - 2071-1050
+DA  - OCT
+PY  - 2021
+VL  - 13
+IS  - 20
+C7  - 11131
+DO  - 10.3390/su132011131
+AN  - WOS:000713179200001
+ER  -
+
+TY  - JOUR
+AU  - Elmaadawy, K
+AU  - Abd Elaziz, M
+AU  - Elsheikh, HA
+AU  - Moawad, A
+AU  - Liu, BC
+AU  - Lu, SF
+TI  - Utilization of random vector functional link integrated with manta ray foraging optimization for effluent prediction of wastewater treatment plant
+T2  - JOURNAL OF ENVIRONMENTAL MANAGEMENT
+AB  - An innovative predictive model was employed to predict the key performance indicators of a full-scale wastewater treatment plant (WWTP) operated with an activated sludge treatment process. The data-driven model was obtained using data gathered from Cairo, Egypt. The proposed model consists of Random Vector Functional Link (RVFL) Networks incorporated with Manta Ray Foraging Optimizer (MRFO). RVFL is used as an advanced Artificial Neural Network (ANN) that avoids the common conventional ANN problems such as overfitting. MRFO is employed to determine the best RVFL parameters to maximize the prediction accuracy of the model. The developed MRFO-RVFL is compared with conventional RVFL to figure out the role of MRFO as an optimization tool to enhance model performance. Both models were trained and tested using experimental data measured during a long period of 222 days. This study aims to provide an accurate prediction of the most widely treated effluent indicators of BOD5 and TSS in the wastewater treatment plants. In this study, ten well-known influent wastewater parameters, BOD5, TSS, and VSS, influent flow rate, pH, ambient temperature, F/M ratio, SRT, WAS, and RAS, the output BOD5 and TSS were modeled and predicted using the integrated MRFO-RVFL algorithms and compared with the standalone RVFL model. The performance of the models was evaluated using different assessment measures such as R-2, RMSE, and others. The obtained results of R-2 and RMSE for the MRFO-RVFL model were 0.924 and 3.528 for BOD5 and 0.917 and 6.153 for TSS, which were much better than the results of conventional RVFL with 0.840 and 6.207 for BOD5 and 0.717 and 10.05 for TSS. Based on the obtained results, the selective model (MRFO-RVFL) exhibited a higher performance and validity to predict the TSS and optimal BOD5.
+SN  - 0301-4797
+SN  - 1095-8630
+DA  - NOV 15
+PY  - 2021
+VL  - 298
+C7  - 113520
+DO  - 10.1016/j.jenvman.2021.113520
+C6  - AUG 2021
+AN  - WOS:000700581300002
+ER  -
+
+TY  - JOUR
+AU  - Hassan, M
+AU  - Essam, T
+AU  - Mira, A
+AU  - Megahed, S
+TI  - Biomonitoring detoxification efficiency of an algal-bacterial microcosm system for treatment of coking wastewater: Harmonization between Chlorella vulgaris microalgae and wastewater microbiome
+T2  - SCIENCE OF THE TOTAL ENVIRONMENT
+AB  - Nowadays, due to worldwide water shortage, water utilities are forced to re-evaluate treated wastewater. Consequently, wastewater treatment plants need to conduct biomonitoring. Coking wastewater (CWW) has toxic, mutative and carcinogenic components with threatening effect on the environment. CWW was selected as a model for complex highly toxic industrial wastewater that should be treated. CWW from Egypt was treated in a nine-liter photobioreactor using an algal-bacterial system. The photobioreactor was operated for 154 days changing different parameters (toxic load and light duration) for optimization. Optimized conditions achieved significant reduction (45%) in the operation cost. The algal-bacterial system was monitored using chemical assays (chemical oxygen demand and phenol analysis), bioassays (phytotoxicity, Artemia toxicity, cytotoxicity, algalbacterial ratio and settleability) and Illumina-MiSeq sequencing of 16S rRNA gene. The algal-bacterial system detoxified (in terms of phytotoxicity, cytotoxicity and Anemia-toxicity) CWW introduced as influent through all phases. A significant difference was recorded in the microbial diversity between influent and effluent samples. Four phyla dominated influent samples; Proteobacteria (77%), Firmicutes (11%), Bacteroidetes (5%) and Deferribacteres (3%) compared to only two in effluent samples; Proteobacteria (66%) and Bacteroidetes (26%). The significant relative-abundance of versatile aromatic degraders (Comamonadaceae and Pseudomonadaceae families) in influent samples conformed to the nature of CWW. Microbial community shifted and promoted the activity of catabolically versatile and xenobiotics degrading families (Chitinophagaceae and Xanthomonadaceae). Co-culture of microalgae had a positive effect on the biodegrading bacteria that was reflected by enhanced treatment efficiency, significant increase in relative abundance of bacterial genera with cyanide-decomposing potential and negative effect on waterborne pathogens. (C) 2019 Elsevier B.V. All rights reserved.
+SN  - 0048-9697
+SN  - 1879-1026
+DA  - AUG 10
+PY  - 2019
+VL  - 677
+SP  - 120
+EP  - 130
+DO  - 10.1016/j.scitotenv.2019.04.304
+AN  - WOS:000468191200011
+ER  -
+
+TY  - JOUR
+AU  - Ahmed, SI
+AU  - Moustafa, MH
+AU  - Metwaly, TS
+AU  - Shata, HM
+AU  - Elmesery, YE
+AU  - El-dahy, S
+AU  - Sirry, AA
+AU  - Al Azab, MA
+AU  - Samhan, FA
+TI  - Grey water footprint for evaluating Zefta wastewater treatment plant: a case study
+T2  - ENVIRONMENTAL TECHNOLOGY
+AB  - The numbers of wastewater treatment plants (WWTP) in Egypt are increasing, yet the general level of pollution associated with wastewater discharge after treatment has not been evaluated. Grey water footprint (GWF) was used to assess the effluent discharges from Zefta WWTP. GWF, before and after treatment, was calculated and followed up to determine its impact on the receiving freshwater body. 150 samples were collected and analysed for BOD5 to determine the optimum operating conditions. Averages values were DO = 2.2, SV30 = 500, SVI = 167, SA = 9.3 d, MLVSS = 2392 mg/L, f/m = 0.16, MLSS in RAS = 7922 mg/L, WAS = 140 m(3)/d and the HRT = 12 h. The removal efficiency of COD and TSS in the primary settling tank reached 39% and 69%, respectively. Average calculations of removal efficiency percentile reached 90-93%. Average freshwater quantities required to reduce pollutants in the receiving body stream were seasonally determined for Zefta WWTP as 5.3 x 10(7) m(3)/year. The average influent BOD5 was 376 mg/L, it was reduced to 47 mg/L in the effluent, wherever the C-min is 6 mg/L and C-nat is 10 mg/L. Statistical analysis has shown a significant direct relation between Delta WFG,mef and WFG,ref reached 0.952 and a significant inverse relation with C-ef -0.982. WFG,T has shown a significant direct relation with C-r 0.974. WFG,T- ref has shown a significant direct relation with C-r as 0.971 and WFG,T as 0.803. It can be concluded that Delta WF is effective in evaluating the efficiency of wastewater treatment and its effect on the quality of receiving water bodies.
+SN  - 0959-3330
+SN  - 1479-487X
+DA  - DEC 18
+PY  - 2024
+VL  - 45
+IS  - 28
+SP  - 6277
+EP  - 6286
+DO  - 10.1080/09593330.2024.2334770
+C6  - APR 2024
+AN  - WOS:001198490500001
+ER  -
+
+TY  - JOUR
+AU  - Awad, H
+AU  - Mossad, M
+AU  - Mahanna, H
+AU  - Foad, M
+AU  - Alalm, MG
+TI  - Comparative assessment of different scenarios for upgrading activated sludge wastewater treatment plants in developing countries
+T2  - SCIENCE OF THE TOTAL ENVIRONMENT
+AB  - Improvement of current wastewater treatment plants (WWTPs) to accommodate the growing influent flow and cope with the increasingly stringent regulations is hindered by the allowed space and the difficulty changing the design parameters. Mathematical modeling is a useful tool for assessing the performance of WWTPs in light of broadening objectives. We herein explore the utilization of mathematical modeling to improve effluent quality in conventional activated sludge systems. BioWin was used to model Mansoura WWTP, one of the largest WWTPs in Egypt. Lab records, design reports, and additional analyses were conducted through site visits and comprehensive sampling campaign. The wastewater was characterized, and the plant-wide model was calibrated following the protocol of the Dutch Foundation for Applied Water Research STOWA. Important kinetic stoichiometric parameters were identified and adjusted during the calibration process. The model validity assessed using different validation periods considering average relative deviation (ARD) values below 20 % acceptable. The optimized nitrification and denitrification processes involved 16 scenarios with different oper-ational conditions. By changing some zones in the aeration basin from aerobic to anoxic and increasing the return activated sludge, the average ammonia and nitrate concentrations were significantly reduced from 23.06 and mg/L to 4.64 and 0.07 mg/L respectively. Furthermore, phosphorus removal optimization was carried through biological and chemical processes. Chemical phosphorus removal was 85.76 % by using a coagulant dosage of 25 mg/L, resulting in an effluent concentration of 1.04 mg P/L. Biological phosphorus removal increased to 85.43 % by modifying the volume of anaerobic and aerobic zones with lower power consumption. Overall, this study demonstrates the effectiveness of mathematical modeling in enhancing effluent quality and reducing energy consumption to meet stringent wastewater treatment regulations.
+SN  - 0048-9697
+SN  - 1879-1026
+DA  - JAN 10
+PY  - 2024
+VL  - 907
+C7  - 168022
+DO  - 10.1016/j.scitotenv.2023.168022
+C6  - NOV 2023
+AN  - WOS:001109319200001
+ER  -
+
+TY  - JOUR
+AU  - Kamel, MA
+AU  - Rizk, NM
+AU  - Gad, M
+AU  - Hassan, GK
+AU  - Al-Sayed, A
+AU  - Fawzy, ME
+AU  - El-Liethy, MA
+AU  - Hamza, IA
+TI  - Comparative performance of activated sludge and waste stabilization ponds for the removal of pollutants and pathogens in full-scale wastewater treatment plants in Egypt
+T2  - SCIENTIFIC REPORTS
+AB  - The discharge of inadequately treated wastewater poses serious public health and environmental risks worldwide. In this study, the performance of two wastewater treatment plants (WWTPs) was evaluated for their ability to remove pathogenic viruses and bacteria, organic and nitrogen compounds, bacteriophages, and bacterial indicators. WWTP-A employs activated sludge treatment technology, whereas WWTP-B utilizes waste stabilization ponds (WSP). The removal rates of chemical oxygen demand (COD) and biological oxygen demand (BOD) were higher in WWTP-A than in WWTP-B, indicating the limited efficiency of the WSP system in treating heavily contaminated sewage. In WWTP-A, bacterial removal rates ranged between 3.9log(10) for Listeria spp. and 6.2 log(10) for Escherichia coli (E. coli), while in WWTP-B, removal ranged from 3.2 log(10) for Pseudomonas aeruginosa to 5.3 log(10) Fecal Streptococci. The viral reduction rate by WWTP-A ranged from 0.9 log(10) for crAssphage to 3 log(10) for human adenovirus (HAdV), whereas in WWTP-B, viral removal ranged between 0.8 log(10) for somatic coliphages (SOMCPH) and 3 log(10) for crAssphage. CrAssphage exhibited significant influent-effluent reduction in both WWTP-A and WWTP-B (Wilcoxon test, p < 0.05). In contrast, significant HAdV reduction was observed only in WWTP-A, SOMCPH only in WWTP-B, while RoV showed no significant reduction in either system. These findings highlight limitations in the ability of conventional treatment processes to consistently remove viral contaminants from treated effluent and underscore the need for improved management strategies to enhance effluent quality.
+SN  - 2045-2322
+DA  - FEB 5
+PY  - 2026
+VL  - 16
+IS  - 1
+C7  - 5266
+DO  - 10.1038/s41598-026-35933-4
+AN  - WOS:001683235600003
+ER  -
+
+TY  - JOUR
+AU  - El Hattab, NA
+AU  - El-Seddik, MM
+AU  - Abdel-Halim, HS
+AU  - Matta, ME
+TI  - Simulation of a full-scale wastewater treatment plant performance at various temperatures using Extended Activated Sludge Model No.1
+T2  - DESALINATION AND WATER TREATMENT
+AB  - In this paper, a simulation model was adapted for the 6th of October wastewater treatment plant (WWTP) located in Cairo, Egypt. The study aims to investigate the effect of variable temperature on treated effluent wastewater with regards to various operational parameters. The temperature in the arid region where the plant is located varies significantly between summer and winter. The simulation model was created using the Runge-Kutta 4th order numerical technique in the MATLAB platform and applies Extended Activated Sludge Model No. 1 (ASM1) equations for WWTP modeling. This model reflected the equations of ASM1 with modified Monod kinetics for the dissociation of soluble biodegradable organic substrates into unionized organic substrates to be utilized by aerobic heterotrophs and autotrophs. Wastewater characterization was determined with a detailed sampling campaign for the WWTP influent, primary settled, and effluent discharges. Model calibration and sensitivity analyses of kinetic parameters were conducted for model validation. A comprehensive study was performed to examine the effect of various operating parameters on the removal of chemical oxygen demand (COD) at different temperatures using the calibrated model. The operational conditions studied are dissolved oxygen (DO), hydraulic retention time (HRT), and mixed liquor volatile suspended solids (MLVSS). The modified model indicates that COD removal efficiency reaches about 65% for MLVSS of 2,500 mg/L at 15 degrees C, whereas the COD removal efficiency is increased by about 15% as the measured temperature increases from 15 degrees C to 35 degrees C at a DO value of 2 mg/L and HRT of 6 h. Furthermore, the simulation results imply that COD removal can be significantly enhanced by increasing both MLVSS and DO to 4,000 and 3 mg/L, respectively.
+SN  - 1944-3994
+SN  - 1944-3986
+DA  - FEB
+PY  - 2021
+VL  - 213
+SP  - 190
+EP  - 201
+DO  - 10.5004/dwt.2021.26726
+AN  - WOS:000651063500017
+ER  -
+
+TY  - JOUR
+AU  - Nasr, MS
+AU  - Moustafa, MAE
+AU  - Seif, HAE
+AU  - El Kobrosy, G
+TI  - Modelling and simulation of German BIOGEST/EL-AGAMY wastewater treatment plants - Egypt using GPS-X simulator
+T2  - ALEXANDRIA ENGINEERING JOURNAL
+AB  - This paper focuses on modelling and simulation of German BIOGEST/EL-AGAMY Sequencing Batch Reactor (SBR) using a package software GPS-X simulator to investigate the plant performance among six scenarios of various durations of fill, react and settle phases as a case study. The Activated Sludge Model 1 (ASM1) was used for biological processes, and the Biochemical Oxygen Demand (BOD) based influent model was used for influent characterization. This case study presents the rule of denitrification process via anoxic conditions to remove nitrates and nitrites which is known to be eutrophic, toxic for aquatic animals, hazardous to human health as well as inhibit phosphorus removal during activated sludge treatment. Also, denitrification process provides a selector operation to prevent filamentous sludge bulking that is considered a major problem in EL-AGAMY WWTP, as well as decreases the overall aeration energy of the batch cycle time. (C) 2012 Faculty of Engineering, Alexandria University. Production and hosting by Elsevier B.V. All rights reserved.
+SN  - 1110-0168
+SN  - 2090-2670
+DA  - DEC
+PY  - 2011
+VL  - 50
+IS  - 4
+SP  - 351
+EP  - 357
+DO  - 10.1016/j.aej.2011.05.003
+AN  - WOS:000216735400011
+ER  -
+
+TY  - JOUR
+AU  - Hamza, H
+AU  - Leifels, M
+AU  - Wilhelm, M
+AU  - Hamza, IA
+TI  - Relative Abundance of Human Bocaviruses in Urban Sewage in Greater Cairo, Egypt
+T2  - FOOD AND ENVIRONMENTAL VIROLOGY
+AB  - Human bocavirus (HBoV) is predominantly found in the respiratory tract infections and in the stool of patients with gastroenteritis symptoms. However, data on the prevalence of HBoV genotypes in environmental samples are limited. Here we addressed the prevalence of HBoV in sewage collected from three different wastewater treatment plants in Egypt. HBoV-1, HBoV-2, and HBoV-3 were detected, whereas none of the samples were positive for HBoV-4. The median concentration of HBoV in influent samples was 8.5 x 10(3) GC/l for HBoV-1, 3.0 x 10(4) GC/l for HBoV-2, and 2.5 x 10(4) GC/l for HBoV-3. The concentration was reduced but not completely removed in the effluent samples. The median concentration in the outlet samples was 2.9 x 10(3) GC/l for HBoV-1, 4.1 x 10(3) GC/l for HBoV-2, and 2.1 x 10(3) GC/l for HBoV-3. Moreover, no seasonality pattern of HBoVs was found. The high incidence of HBoV in sewage samples provided an evidence of its circulation in the local population. Although the role of HBoV in respiratory or gastro-intestinal infections still remains to be fully elucidated, the risk of infection via contaminated water should be taken into consideration.
+SN  - 1867-0334
+SN  - 1867-0342
+DA  - SEP
+PY  - 2017
+VL  - 9
+IS  - 3
+SP  - 304
+EP  - 313
+DO  - 10.1007/s12560-017-9287-3
+AN  - WOS:000407378300007
+ER  -
+
+TY  - JOUR
+AU  - Al Madany, AM
+AU  - El-Seddik, MM
+AU  - Abdallah, KZ
+TI  - Extended Activated Sludge Model No.1 with Floc and Biofilm Diffusion for Organic and Nutrient Removal
+T2  - JOURNAL OF ENVIRONMENTAL ENGINEERING
+AB  - This paper presents a modified mathematical model for substrate degradation and nutrient removal by aerobic microorganisms. The modified model is based on Activated Sludge Model No.1 (ASM1) for bacterial growth incorporated with substrate diffusion into flocs and biofilms. Monod kinetics are modified to consider the proton translocation theory for substrate dissociation in ASM1. Microbial growth rate coupled with mass transport rate was studied for heterotrophs and autotrophs in bulk solution and the boundary layer of biofilms to reveal the extra degree of freedom of this dynamic model. Moreover, the sensitivity analysis of the modified model was discussed at steady state using the Newton-Raphson technique. A decrement in the removal efficiency of chemical oxygen demand (COD) and ammonia nitrogen (NH4-N) was obtained under the influence of the diffusion principle compared with modified Monod substrate conversion. However, the decline in biofilm thickness to 50 mu m at heterotrophic and autotrophic biomass concentration of 15 kg/m3 and 1 kg/m3, respectively, enhanced the removal of both influent COD of 200 mg/L and influent NH4-N of 30 mg/L in an Integrated Fixed Film Activated Sludge (IFAS) pilot plant experiment established at Zenein wastewater treatment plant (WWTP), Giza, Egypt. (c) 2020 American Society of Civil Engineers.
+SN  - 0733-9372
+SN  - 1943-7870
+DA  - APR 1
+PY  - 2020
+VL  - 146
+IS  - 4
+C7  - 04020008
+DO  - 10.1061/(ASCE)EE.1943-7870.0001669
+AN  - WOS:000515538800008
+ER  -
+
+TY  - JOUR
+AU  - Abo-Shanab, WA
+AU  - Elsilk, SE
+AU  - Hemdan, HE
+AU  - Shalaby, MM
+TI  - Bacterial bioremediation: A sustainable approach to wastewater treatment and promoting the growth of Vicia faba (L.)
+T2  - EGYPTIAN JOURNAL OF BOTANY
+AB  - This study explores the use of bacterial isolates from wastewater treatment plants in El-Gharbia Governorate, Egypt, for improving wastewater quality and enhancing the growth of Vicia faba (L.) seedlings. Twenty-five bacterial isolates were collected from various wastewater treatment stages, including influent, sedimentation tanks, aeration tanks, and effluents. Five isolates (1, 3, 7, 15, and 21) were identified as highly effective in treating wastewater whereas, isolate no.1 achieved the most significant reductions in total suspended solids (TSS), biological oxygen demand (BOD), and chemical oxygen demand (COD). Further testing on Kafr El-Zayat wastewater showed that isolate No. 1 had ability to reduce TSS, BOD, and COD by 60%, 61%, and 68%, respectively, after two days. A mixture of the top five isolates (Tmix) improved these reductions to 65%, 68%, and 70%. Furthermore, the bacterial consortium effectively removed heavy metals such as Cd, Cr, Cu, Fe, Mn, and Pb, with removal efficiencies up to 97% for Mn and 96% for Fe. Molecular identification using 16S rRNA sequencing identified the isolates as Klebsiella sp., Proteus sp., Trabulsiella sp., Escherichia sp., and Kosakonia sp. Irrigation with treated wastewater, especially using Tmix, significantly improved the growth of Vicia faba (L.) seedlings, enhancing shoot height, fresh weight, photosynthetic efficiency, antioxidant enzyme activities, and key biochemical compounds like ascorbic acid, phenolics, and flavonoids. The treatments also increased nutrient uptake, particularly potassium and nitrogen. This study highlights bacterial bioremediation as a sustainable approach to wastewater treatment and agricultural application.
+SN  - 0375-9237
+SN  - 2357-0350
+DA  - JUL
+PY  - 2025
+VL  - 65
+IS  - 3
+SP  - 321
+EP  - 339
+DO  - 10.21608/ejbo.2025.349398.3142
+AN  - WOS:001543239200003
+ER  -
+
+TY  - JOUR
+AU  - Shaheen, M
+AU  - Elmahdy, EM
+AU  - Shahein, YE
+TI  - The first detection of SARS-CoV-2 RNA in urban wastewater in Giza, Egypt
+T2  - JOURNAL OF WATER AND HEALTH
+AB  - The new coronavirus (SARS-CoV-2) is a respiratory virus causing coronavirus disease (COVID-19). Individuals with COVID-19 can shed the viral genome in their feces, even if they do not have symptoms, and the virus can be detected in wastewater. The current study provides the first surveillance of SARS-CoV-2 RNA genome in the wastewater in Egypt. To study this aim, untreated influent (n = 48) and treated effluent (n = 48) samples were collected between January and December 2021 from the wastewater treatment plant in Giza. The viral RNA genome was determined by reverse transcription-polymerase chain reaction (RT-PCR) (S, E, and N target regions) and real-time quantitative reverse transcription-PCR (RT-qPCR) (N1 and N2 target regions). The RT-PCR assay failed to detect SARS-CoV-2 RNA in all samples analyzed, whereas RT-qPCR succeeded in the detection of N gene of SARS-CoV-2 in 62.5% of untreated influent samples. The RT-qPCR Ct values of those samples tested positive ranged from 19.9 to 30.1 with a mean of 23. The treated effluent samples were negative for viral RNA detected by both RT-PCR and RT-qPCR, indicating the efficiency of the sewage treatment plant in degrading SARS-CoV-2. Our preliminary findings provide evidence for the value of wastewater epidemiology approach for the surveillance of SARS-CoV-2 in the population to assist in the response of public helath to covid 19 outbreak.
+SN  - 1477-8920
+SN  - 1996-7829
+DA  - AUG
+PY  - 2022
+VL  - 20
+IS  - 8
+SP  - 1212
+EP  - 1222
+DO  - 10.2166/wh.2022.098
+C6  - AUG 2022
+AN  - WOS:000838229800001
+ER  -
+
+TY  - JOUR
+AU  - Ibrahim, S
+AU  - El-Liethy, MA
+AU  - Elwakeel, KZ
+AU  - Hasan, MAG
+AU  - Al Zanaty, AM
+AU  - Kamel, MM
+TI  - Role of identified bacterial consortium in treatment of Quhafa Wastewater Treatment Plant influent in Fayuom, Egypt
+T2  - ENVIRONMENTAL MONITORING AND ASSESSMENT
+AB  - This study was aimed to biologically treat domestic wastewater using identified bacterial consortium for chemical pollutants removal by treating/passing it through sand biofilters. The identification, toxicity test, and the optimum dose of the investigated bacterial consortium were carried out using Microtox analyzer and Batch biological treatment, respectively. Furthermore, application of sedimentation followed by gravel and sand biofilters for wastewater treatment was evaluated. The results showed that the bacterial consortium is composed of Pediococcus acidilactici, Pediococcus pentosaceus, Lactobacillus plantarum, and Bacillus subtilis. The optimum dose for wastewater treatment within 6 h of contact time is 2.5 mg/L, this dose (2.5 mg/L) has no toxic effect. The removal percentage of chemical oxygen demand (COD), biological oxygen demand (BOD), total solids (TS), total dissolved solids (TDS), total suspended solids (TSS), ammonia, nitrate, total Kjeldahl nitrogen (TKN), and oil and grease reached 93.4, 83.5, 37.5, 49.2, 93.4, 100, 55.7, 76.6, and 76% in the effluent of the treated wastewater, respectively after the third sand biofilter filtration. It can be concluded that using bacterial consortium for domestic wastewater treatment could be a good tool for chemical pollutants removal. Moreover, this study provides low cost and eco-friendly tool for domestic wastewater treatment using simple multistage biofilters based on an identified bacterial consortium. This system can be upscaled for the treatment of larger volumes of wastewater.
+SN  - 0167-6369
+SN  - 1573-2959
+DA  - FEB 4
+PY  - 2020
+VL  - 192
+IS  - 3
+C7  - 161
+DO  - 10.1007/s10661-020-8105-9
+AN  - WOS:000514289600002
+ER  -
+
+TY  - JOUR
+AU  - Hamza, H
+AU  - Rizk, NM
+AU  - Gad, MA
+AU  - Hamza, IA
+TI  - Pepper mild mottle virus in wastewater in Egypt: a potential indicator of wastewater pollution and the efficiency of the treatment process
+T2  - ARCHIVES OF VIROLOGY
+AB  - There is increasing evidence that the fecal indicator bacteria that are routinely used for testing water quality are inadequate for ensuring protection of the public health. Pepper mild mottle virus (PMMoV) has recently been suggested as an alternative indicator of human fecal contamination in water; however, in Egypt there are no data available about its occurrence and concentration in aquatic environment. The concentration of PMMoV in the influent and effluent of three wastewater treatment plants was measured using qRT-PCR over a period of one year and compared to that of human adenovirus (HAdV), which is considered an indicator for human fecal contamination. PMMoV was detected in similar to 94% of the influent samples and 78% of the effluent samples, with concentrations ranging from 3.9 x 10(4) to 3.3 x 10(8) genome copies/l (GC/l) in the influent and 3.9 x 10(4) to 1.2 x 10(7) GC/l in the effluent. Similarly, HAdV was identified in 88% and 78% of the influent and effluent samples, respectively. The HAdV concentration ranged between 1.5 x 10(4) and 1.5 x 10(7) GC/l for the influent and 2.6 x 10(4) and 4.4 x 10(6) GC/l for the effluent. No significant difference was found between the removal ratio of PMMoV and HAdV. Viral reduction of 0.2-1.9 log(10) and 0.2- 2.3 log(10) by the treatment process was observed for PMMoV and HAdV, respectively. Both viruses showed no clear seasonality. Our data support the use of PMMoV as a fecal indicator of wastewater contamination and a process indicator for the performance of the treatment process.
+SN  - 0304-8608
+SN  - 1432-8798
+DA  - NOV
+PY  - 2019
+VL  - 164
+IS  - 11
+SP  - 2707
+EP  - 2713
+DO  - 10.1007/s00705-019-04383-x
+AN  - WOS:000488510500007
+ER  -
+
+TY  - JOUR
+AU  - Ali, OS
+AU  - Hozayen, WG
+AU  - Almutairi, AS
+AU  - Edris, S
+AU  - Karkashan, A
+AU  - Abulfaraj, AA
+AU  - Attar, R
+AU  - Ouf, AA
+AU  - Abbas, B
+AU  - Mahmoud, HM
+TI  - The Assessment of the Risk Ranking and Mobility Potential Associated with Environmental Resistomes in Wastewater Using Metagenomic Assembly
+T2  - SUSTAINABILITY
+AB  - The environmental pollution of antibiotic resistance genes (ARGs) and antibiotic-resistant bacteria (ARB) is a growing public health concern. In the current study, de novo metagenomic assembly and bioinformatics analysis approaches were utilized to estimate the quantitative risk index of the environmental resistomes in wastewater influent (INF) and effluent (EFF) of a conventional wastewater treatment plant (WWTP) in Egypt. Furthermore, the risk indices of the local INF and EFF resistomes were compared to those calculated for the selected publicly available wastewater datasets from eight countries worldwide. Additionally, a classification framework prioritizing the public health hazard level of the discharged non-redundant highly mobilized ARGs was introduced. This integrative outline considered the estimated mobility potential percentage, host pathogenicity, and annotation category (perfect, strict, and loose) of the detected ARGs on their assembled contigs. Moreover, high-quality metagenome-assembled genomes (MAGs) were extracted and the putative genome bins with acquired ARGs were determined. The comprehensive resistome risk scores of the local WWTP showed that INF resistome had a slightly higher risk index (47.87) compared to the average score of the other examined counterparts (41.06). However, the estimated risk value of EFF resistome (26.80) was ranked within the global average (26.06) of the selected international WWTPs. Furthermore, the determination of the samples' risk ranking showed that most of the effluent resistomes were clustered in a lower risk rank compared to the other selected samples for raw sewage, influent, and hospital wastewater, indicating the impact of the wastewater treatment process on reducing the ARG mobilization potential in downstream environments. The evaluation of the ARGs' genetic context in their ARG-carrying contigs (ACCs) indicated that a total of 161/648 (25%) non-redundant ARGs were co-located with sequences of mobile genetic determinants on the same ACC in both the INF and EFF assemblies. These ARGs comprised the pan mobile resistome of the studied WWTP. Of them, 111 ARGs with a mobility potential percent (M%) less than 95% were grouped at the least risk level 5. The remaining 50 highly mobilized ARGs (M% >= 95%) were extracted and classified into four higher risk levels. Those of risk levels 1 and 2 (39 ARGs) represented the current ARG dissemination threats for further monitoring in downstream environments, where they were all carried by pathogenic hosts and annotated to the perfect and strict categories by the resistance gene identifier software (RGI). A total of 10 highly mobilized ARGs were assigned to risk rank 3, as they comprised the loose hits of the RGI analysis. Finally, the risk level 4 ARGs constituted genes that co-existed with the non-pathogenic sequence on the ACCs and were represented by one gene in the current analysis framework. The two previous categories constituted new highly mobilized ARGs of emergent threat to public health. On the other hand, a total of 35 and 118 MAGs were recovered from INF and EFF assembled metagenomes, respectively, using selection cutoff thresholds of a minimum completeness of 70% and a maximum contamination of 10%. While none of the INF MAGs carried any acquired ARGs, six EFF genome bins (5%) were associated with ten acquired ARGs, as indicated by the ResFinder software. These results suggest that potential horizontal gene transfer (HGT) events have evolved among the community members of the studied EFF samples.
+SN  - 2071-1050
+DA  - NOV
+PY  - 2022
+VL  - 14
+IS  - 21
+C7  - 14292
+DO  - 10.3390/su142114292
+AN  - WOS:000883568400001
+ER  -
+
+TY  - JOUR
+AU  - Hossen, H
+AU  - Mahmod, WE
+AU  - Negm, A
+AU  - Nakamura, T
+TI  - Assessing Water Quality Parameters in Burullus Lake Using Sentinel-2 Satellite Images
+T2  - WATER RESOURCES
+AB  - Burullus lake is one of the coastal lakes in northern Egypt. Burullus lake is connected to seven drains through its western, eastern, and southern shores. The discharge of untreated wastewater (domestic, industrial, and agricultural) from these drains caused degradation for the water quality of the lake. Therefore, it is needed to develop a methodology to monitor water quality parameters at a low cost. This study is a trial to estimate water quality parameters from remote sensing data (reflectance data) by developing statistical regression models. Sentinel-2 reflectance data are compared to field measurements. The field measurements include transparency (SDT), chlorophyll-a concentration (Chl-a), total nitrogen (TN), total phosphorus (TP), and salinity. The coefficient of determination (R-2) and normalized root mean square error (NRMSE) are calculated to evaluate the goodness of fit between field measurements and reflectance values. The results show that the optimum bands and bands ratios to estimate SDT, Chl-a, TN, TP, and Salinity are B6/B7, B7/B8, B8A, B8/B3, and B3/B8, respectively. The developed regression model is acceptable to be used for detecting water parameters and the produced R-2 and NRMSE are within the range from 0.52 to 0.83 and from 0.12 to 0.34, respectively. The distribution maps of water quality parameters were built using the regression equations by writing these equations in the raster calculator as raster calculation expression. The results of this study show that both optical and non-optical water quality parameters are reasonably correlated with Sentinel-2 reflectance data as a low-cost data source.
+SN  - 0097-8078
+SN  - 1608-344X
+DA  - APR
+PY  - 2022
+VL  - 49
+IS  - 2
+SP  - 321
+EP  - 331
+DO  - 10.1134/S0097807822020087
+AN  - WOS:000773989000017
+ER  -
+
+TY  - JOUR
+AU  - Ayoub, M
+AU  - El-Morsy, A
+TI  - Applying the Wastewater Quality Index for Assessing the Effluent Quality of Recently Upgraded Meet Abo El-koum Wastewater Treatment Plant
+T2  - JOURNAL OF ECOLOGICAL ENGINEERING
+AB  - The wastewater quality index (WWQI) can be defined as a single value, which reflects the overall wastewater quality related to its input constituent parameters. The major objective of the present study was to investigate the suitability of the effluent quality from Meet Abo El-koum wastewater treatment plant in Egypt for safe disposal based on the wastewater quality index approach. Moreover, statistical analysis was applied to develop a simple model using multiple linear regression (MLR) for accurate prediction of WWQI depending on different wastewater quality parameters. The results indicate good quality of the treated wastewater for safe disposal in general. Moreover, it is apparent that about 17% of the WWQI values reached excellent quality referring to the classification of the WWQI levels. For greater simplicity, a relationship between BOD5 and COD was deduced using linear regression, so that the results of the BOD5 analyses that appear after five days can be skipped. This approximation can be used to calculate WWQI on a specific day given the results of the treated wastewater analyses on that day.
+SN  - 2299-8993
+DA  - FEB
+PY  - 2021
+VL  - 22
+IS  - 2
+SP  - 128
+EP  - 133
+DO  - 10.12911/22998993/130893
+AN  - WOS:000615787800014
+ER  -
+
+TY  - JOUR
+AU  - Abd El-Mageed, AMG
+AU  - Enany, TA
+AU  - Goher, ME
+AU  - Hassoun, MEM
+TI  - Forecasting water quality parameters in Wadi El Rayan Upper Lake, Fayoum, Egypt using adaptive neuro-fuzzy inference system
+T2  - EGYPTIAN JOURNAL OF AQUATIC RESEARCH
+AB  - Wadi El-Rayan depression, located southwest of Cairo, has two artificial lakes; the upper (first) and lower (second) lakes that are used as reservoirs for the drainage of agricultural wastewater through El-Wadi Drain. Wadi El-Rayan Upper Lake, which is connected directly to El-Wadi Drain, is considered among the most important water-resource lakes in Egypt. In this study, the water quality parameters, such as chemical oxygen demand, biochemical oxygen demand, ammonia, and nitrate of the lake in 2030 is predicted. Hybrid artificial intelligence techniques are considered effective procedures for defining optimal solutions for many problems. To forecast the water-quality parameters of Wadi El-Rayan Upper Lake, various adaptive neuro-fuzzy inference system (ANFIS) models were implemented herein using MATLAB SIMULINK and MATLAB ANFIS GUI. Most of the measurement data were used in the training processes and the rest were used for model testing and validation. The developed models were compared to determine the most accurate one, which was in turn used for predicting the physicochemical parameters of the Upper Lake in 2030 . (c) 2021 National Institute of Oceanography and Fisheries. Hosting by Elsevier B.V. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-nc-nd/4.0/).
+SN  - 1687-4285
+SN  - 2090-3278
+DA  - MAR
+PY  - 2022
+VL  - 48
+IS  - 1
+SP  - 13
+EP  - 19
+DO  - 10.1016/j.ejar.2021.10.001
+C6  - MAR 2022
+AN  - WOS:000777586400002
+ER  -
+
+TY  - JOUR
+AU  - Sakran, T
+AU  - Matooq, P
+AU  - El-Shahawy, G
+AU  - Shalaby, M
+AU  - Sabry, H
+AU  - Gad, M
+TI  - Monitoring Water Quality Parameters in Egyptian Tap Water
+T2  - POLISH JOURNAL OF ENVIRONMENTAL STUDIES
+AB  - Free-living amoebae can potentially cause infections in humans and animals. Contaminants in the water can affect water quality and, consequently, human health. A total of 68 tap water samples were collected during a one-year period to evaluate the quality of tap water in six districts in Fayoum Governorate according to free-living amoebae, bacteriological and physicochemical aspects. All parameters of water were tested according to the standard methods for the examination of water and wastewater. Overall, the detection rate of free-living amoebae in tap water samples was 39.7% (27/68). Seasonally, the highest detection rates of free-living amoebae were recorded during the autumn months (52.9%), followed by spring (47.1%), summer (35.3%) and winter (23.5%). We found no correlation between free-living amoebae and water quality parameters except for temperature. In conclusion, surveillance of FLAs in water resources is an important task for controlling the transmission of these pathogens.
+SN  - 1230-1485
+SN  - 2083-5906
+PY  - 2019
+VL  - 28
+IS  - 4
+SP  - 2815
+EP  - 2821
+DO  - 10.15244/pjoes/92820
+AN  - WOS:000467051900028
+ER  -
+
+TY  - JOUR
+AU  - Wahaab, RA
+AU  - Alseroury, FA
+TI  - Wastewater treatment: a case study of electronics manufacturing industry
+T2  - INTERNATIONAL JOURNAL OF ENVIRONMENTAL SCIENCE AND TECHNOLOGY
+AB  - Industrial wastewater from electronics industries contains a high load of cyanide, toxic metals and chemical oxygen demand (COD). In the present study, a chemical treatment of electronics industry effluent was carried out for one of the largest electronics factories in Egypt. Alkaline chlorination and chemical reduction were performed sequentially as pretreatment steps with the aim of removing cyanide and Cr+6 from the effluent of the nickel-chrome production line. Thereafter, pretreated water was mixed with the end pipe effluent containing wastewater of all production lines and evaluated for final treatment using coagulation process. Different coagulants (CaO, FeSO4, polyelectrolyte) were applied with different compositions and concentrations. The water quality parameters such as COD, biological oxygen demand (BOD), cyanide, heavy metals and pH were estimated in an attempt to achieve a higher treatment efficiency. The results showed that the alkaline chlorination removed 100% of cyanide at pH 11 during 2h of reaction time. Sequentially, a complete reduction of hexavalent chromium (Cr+6) to non-toxic trivalent chromium (Cr+3) was achieved at pH 2 during pretreatment of nickel-chrome wastewater. Among various coagulants, the combination of CaO (80mg/L) with FeSO4 (60mg/L) represented highest treatment efficiency of wastewater within the permissible limits. BOD and COD were decreased to as low as 43 and 67mg/L, whereas heavy metals (Cr, Cu, Ni and Zn) were found below 0.02mg/L. Overall, the results revealed that this method could be adopted to establish an economical and efficient wastewater treatment system for effluents of electronics industries.
+SN  - 1735-1472
+SN  - 1735-2630
+DA  - JAN
+PY  - 2019
+VL  - 16
+IS  - 1
+SP  - 47
+EP  - 58
+DO  - 10.1007/s13762-017-1529-2
+AN  - WOS:000455252700005
+ER  -
+
+TY  - JOUR
+AU  - El Sayed, SM
+AU  - Hegab, MH
+AU  - Abdelhameed, MS
+AU  - Goher, ME
+TI  - Evaluating the restoration of Lake Manzala after dredging using water quality parameters and zooplankton changes
+T2  - SCIENTIFIC REPORTS
+AB  - Lake Manzala is the largest northern lake in Egypt and receives significant quantities of wastewater. This study was conducted in 2015 and 2022 (before and after dredging) to assess changes in physicochemical parameters [transparency, salinity, dissolved oxygen (DO), chemical oxygen demand (COD), biological oxygen demand (BOD), and nutrients] as well as the community composition of zooplankton in relation to the dredging process. Water quality parameters, particularly salinity, classified the different lake sites into three groups (north, middle, and south) in 2015 and two groups (north-middle and south) in 2022. The highest values for transparency, salinity, and DO were recorded in the northern sector, while the highest values for BOD, COD, and nutrients were found in the southern sector. A total of 43 zooplankton species were identified in 2015, compared to 31 species in 2022. Notably, the number of saline species increased in 2022 to 12 species, and their distribution extended into the northern and middle sectors. Additionally, principal component analysis (PCA) revealed that zooplankton species could be divided into saline and freshwater groups. The study concluded that the chemical parameters and zooplankton composition in 2022 differed significantly from those in 2015 due to dredging, which altered the lake's ecology by increasing salinity and reducing nutrient levels, particularly in the northern and middle regions.
+SN  - 2045-2322
+DA  - MAY 10
+PY  - 2025
+VL  - 15
+IS  - 1
+C7  - 16306
+DO  - 10.1038/s41598-025-98069-x
+AN  - WOS:001488481700022
+ER  -
+
+TY  - JOUR
+AU  - Helaly, MN
+AU  - El-Sheery, NI
+AU  - El-Hoseiny, H
+AU  - Rastogi, A
+AU  - Kalaji, HM
+AU  - Zabochnicka-Swiatek, M
+TI  - Impact of treated wastewater and salicylic acid on physiological performance, malformation and yield of two mango cultivars
+T2  - SCIENTIA HORTICULTURAE
+AB  - Limitation of fresh water for agriculture irrigation is a worldwide problem, especially in countries located in the arid region like Egypt. This work demonstrates the impact of treated wastewater on two mango cultivars, cv. "Keitt" and cv. "Ewais". Treated wastewater contains comparatively more contaminant than fresh water, therefore salicylic acid (SA) was added to the treated wastewater to study their combined impact on mango cultivars. Observation indicated that both cultivars positively responded to treated wastewater and/or SA in a similar manner regarding growth, yield and fruit quality parameters. Obtained data revealed that treated wastewater and/or SA promoted vegetative growth and exhibited inhibitory role on the occurrence of malformation and fruitlet abscission. Studied biochemical features related to lipid peroxidation and oxidative system were differently affected. Cultivar "Keitt" had higher activity of catalase, peroxidase, and superoxide dismutase. as compared to cv. "Ewais". In the resistant cv. "Keitt" the constitutive level of lipid peroxidation was lower, but the activity of enzymatic antioxidants and non-enzymatic antioxidants was higher than the susceptible cultivar "Ewais". Similarly, Nitrogen metabolism enzymes and photosynthetic performance were inherently higher in cv. "Keitt". The comparative analysis between the two mango cultivars, based on malformation percentage analysis, indicated that cv. "Keitt" can be categorized into the tolerant group (1-10%), whereas cv. "Ewais" into susceptible ones (20-40%). Our results suggested that cv. "Keitt" possess better protection mechanisms against oxidative damage as compared to the relatively susceptible cultivar "Ewais". It is based on maintaining higher inherited and increased activity of the antioxidant system. Our work underlines the relation between malformation tolerance and antioxidant defence system. In this work, we suggest the performance of antioxidant defence system as a potential biochemical indicator for screening mango genotypes for malformation behaviour.
+SN  - 0304-4238
+SN  - 1879-1018
+DA  - MAR 15
+PY  - 2018
+VL  - 233
+SP  - 159
+EP  - 177
+DO  - 10.1016/j.scienta.2018.01.001
+AN  - WOS:000428605600020
+ER  -
+
+TY  - JOUR
+AU  - El-Rawy, M
+AU  - Fathi, H
+AU  - Abdalla, F
+TI  - Integration of remote sensing data and in situ measurements to monitor the water quality of the Ismailia Canal, Nile Delta, Egypt
+T2  - ENVIRONMENTAL GEOCHEMISTRY AND HEALTH
+AB  - The Ismailia Canal is one of the most important tributaries of the River Nile in Egypt. It is threatened by extinction from several sources of pollution, in addition to the intersection and nearness of the canal path with the Bilbayes drain and the effluent from the two largest conventional wastewater treatment plants in Greater Cairo. In this study, the integration of remote sensing and geospatial information system techniques is carried out to enhance the contribution of satellite data in water quality management in the Ismailia Canal. A Landsat-8 operational land imager image dated 2018 was used to detect the land use and land cover changes in the area of study, in addition to retrieving various spectral band ratios. Statistical correlations were applied among the extracted band ratios and the measured in situ water quality parameters. The most appropriate spectral band ratios were extracted from the NIR band (near infrared/blue), which showed a significant correlation with eight water quality metrics (CO3, BOD5, COD, TSS, TDS, Cl, NH4, and fecal coliform bacteria). A linear regression model was then established to predict information about these important water quality parameters along Ismailia Canal. The developed models, using linear regression equations for this study, give a set of powerful decision support frameworks with statistical tools to provide comprehensive, integrated views of surface water quality information under similar circumstances.
+SN  - 0269-4042
+SN  - 1573-2983
+DA  - JUL
+PY  - 2020
+VL  - 42
+IS  - 7
+SP  - 2101
+EP  - 2120
+DO  - 10.1007/s10653-019-00466-5
+AN  - WOS:000552019000018
+ER  -
+
+TY  - JOUR
+AU  - El-Zeiny, A
+AU  - Hassan, E
+AU  - Kaamoush, M
+TI  - Environmental variables-based spatial model for locating bacterial contamination in the Nile coastal region
+T2  - EURO-MEDITERRANEAN JOURNAL FOR ENVIRONMENTAL INTEGRATION
+AB  - Assessing bacterial contamination in coastal waters is essential for protecting public health and aquatic resources, yet field-based assessments are often constrained by cost and logistical challenges. This study presents a remote sensing-based spatial modeling approach to evaluate bacterial contamination in the northern coastal Nile Delta of Egypt. Multispectral Landsat imagery was processed to derive land use/cover, water quality parameters (TP, TN, DO, SS, and BOD), and key environmental variables including chlorophyll (NDVI) and water temperature (LST). These variables were incorporated into a novel cartographic model designed to map bacterial contamination risk. Model outputs were compared with a previously published algorithm to assess relative performance. An observed fluctuation was reported in water quality parameters; TP (0.029 to 367 mg/L), TN (0.000302 to 0.0488 mg/L), BOD (0 to 15.7 mg/L), SS (16.6 to 759 mg/L), DO (3.48 to 6.62 mg/L), temperature (13.2 to 34.5 degrees C) and Chlorophyll index (-1 to 0.858). The developed model showed similar spatial pattern to the previous empirical algorithm since the high bacterial contamination was located at the southern part of the study area particularly at Manzala and Malahaat Lakes due to the extensive wastewater discharge into these sites. These findings demonstrate that integrating remote sensing with spatial modeling offers an effective and transferable early-warning tool for monitoring bacterial contamination, especially in data-limited and inaccessible regions.
+SN  - 2365-6433
+SN  - 2365-7448
+DA  - JAN 5
+PY  - 2026
+VL  - 11
+IS  - 1
+C7  - 60
+DO  - 10.1007/s41207-025-00999-5
+AN  - WOS:001654506800003
+ER  -
+
+TY  - JOUR
+AU  - Aly, MM
+AU  - Zayed, MSM
+AU  - Salem, MS
+AU  - Mostafa, MK
+TI  - Evaluating the Impacts of Discharging the Effluent of Al-Gabal Al-Asfar Wastewater Treatment Plant on Ismailia Canal in Egypt to Maximize Revenue and Ensure Sustainability
+T2  - AIR SOIL AND WATER RESEARCH
+AB  - This study seeks to examine the impact of directly releasing the treated wastewater from Al-Gabal Al-Asfar WWTP into Ismailia Canal, Egypt, and evaluate how the discharged water affects the water quality and quantity of Ismailia Canal. The HECRAS 1D model is employed to model water quantity, whereas the QUAL2K model is applied to assess the water quality parameters including dissolved oxygen (DO), pH, biological oxygen demand (BOD), chemical oxygen demand (COD), total phosphorus (TP), nitrate nitrogen (NO3-N), and ammonium (NH4-N). In the winter and summer of 2023, five scenarios were evaluated with a discharge flow varying from 1.15 to 2.50 Mm3/day for the treated water released from Al-Gabal Al-Asfar WWTP, intended for injection into the Ismailia Canal. The optimal scenario was chosen according to the canal water quality post-injection following Article 49 of Law 92/2013, along with the hydraulic capacity of the canal's cross-section. The findings indicated that the fifth scenario (recycling 46% of the treated water, which amounts to 1.15 million cubic meters daily) is the optimal scenario for keeping the concentration of the studied parameters in the Ismailia Canal within the allowable limits and ensuring the canal's cross-section remains hydraulically secure. Nonetheless, the fourth scenario (reusing 1.50 million cubic meters per day) might be feasible if the efficiency of the plant is enhanced by lowering the ammonium-nitrogen concentration in the effluent. Overall, the suggested solutions can only be implemented if rigorous preventive actions and contingency plans are put into effect on-site. Furthermore, wastewater at Al-Gabal Al-Asfar WWTP must undergo tertiary treatment before its discharge into the Ismailia Canal. The findings of this research may contribute to a decision support system concerning the reuse of treated wastewater in any nation facing water shortages.
+SN  - 1178-6221
+PY  - 2025
+VL  - 18
+C7  - 11786221251315058
+DO  - 10.1177/11786221251315058
+AN  - WOS:001415735400001
+ER  -
+
+TY  - JOUR
+AU  - Darwish, MH
+AU  - Megahed, HA
+AU  - Sayed, AG
+AU  - Abdalla, O
+AU  - Scopa, A
+AU  - Hassan, SHA
+TI  - Hydro-Geochemistry and Water Quality Index Assessment in the Dakhla Oasis, Egypt
+T2  - HYDROLOGY
+AB  - Water quality is crucial to the environmental system and thus its chemistry is important, and can be directly related to the water's source, the climate, and the geology of the region. This study focuses on analyzing the hydrochemistry of specific locations within the Dakhla Oasis in Egypt. A total of thirty-nine groundwater samples representing the Nubian Sandstone Aquifer (NSSA) and seven surface water samples from wastewater lakes and canals were collected for analysis. Key parameters such as pH, electrical conductivity (EC), and total dissolved solids (TDS) were measured on-site, while major ions and trace elements (Fe+2 and Mn+2) were analyzed in the laboratory. The water quality index (WQI) method was employed to assess the overall water quality. Hydro-chemical facies were investigated using Piper's, Scholler's, and Stiff diagrams, revealing sodium as the dominant cation and chloride, followed by bicarbonate as the dominant anion. The hydro-chemical composition indicates that Na-Cl constitutes the primary water type in this study. This points to the dissolution of evaporates and salt enrichment due to intense evaporation resulting from the region's hyper-aridity. In groundwater samples, the order of hydro-chemical facies is HCO3- > Cl- > SO4-2 > Na+ > Ca+2 > K+ > Mg+2, while in wastewater samples, it is Cl- > Na+ > SO4-2 > HCO3- > Ca+2 > Mg+2 > K+. When considering iron and manganese parameters, the water quality index (WQI) values suggest that most groundwater samples exhibit excellent to good quality but become poor or very poor when these elements are included. This study could prove valuable for water resource management in the Dakhla Oasis.
+SN  - 2306-5338
+DA  - OCT
+PY  - 2024
+VL  - 11
+IS  - 10
+C7  - 160
+DO  - 10.3390/hydrology11100160
+AN  - WOS:001343505400001
+ER  -
+
+TY  - JOUR
+AU  - Refaay, DA
+AU  - Hussein, MH
+AU  - Abdel-Hamid, M
+AU  - Shabaan, SA
+AU  - Mohammad, DM
+TI  - Biopolymer treatment of ammonium-rich industrial effluents for the mass cultivation of microalgae
+T2  - JOURNAL OF APPLIED PHYCOLOGY
+AB  - Although wastewater reutilization for microalgae culturing can meet the dual goals of wastewater treatment and biomass production, some effluents with high contaminant concentrations are toxic to microalgae, necessitating pretreatment protocols to lower the toxicity before bioremediation. The present study aimed to bioremediate the industrial effluents of El Delta Co. for Fertilizers and Chemical Industries (Mansoura, Egypt), using sodium alginate as a pretreatment to enable reuse as a growth medium for microalgae culturing. Various water quality parameters signified the inferior state of the effluent with an ammonia-N concentration of 185.76 mg L-1. Toxicity investigations of the raw industrial effluents revealed toxicity to Chlorella sorokiniana, Scenedesmus vacuolatus and Pseudokirchneriella subcapitata. Effluent bioremediation was adopted using different concentrations of the biopolymer sodium alginate, and 1.0 g L-1 sodium alginate resulted in the highest removal of both ammonia-N and heavy metals. Chlorella sorokiniana and S. vacuolatus successfully grew in the 1.0 g L-1 alginate-treated effluent. Chlorella sorokiniana removed 87.8% of the ammonia-N, 75% of the copper, and 100% of the phosphorus. Scenedesmus vacuolatus consumed 85.7% of the ammonia-N, 66.7% of the copper, and 100% of the phosphorus. Adjusting the N:P mass ratio to 9.9 resulted in high tolerance of C. sorokiniana and S. vacuolatus to the effluent toxicity, with an EC50 > 100%. The 1.0 g L-1 sodium alginate-treated effluent stimulated C. sorokiniana and S. vacuolatus growth relative to the control. Additionally, C. sorokiniana and S. vacuolatus had the highest biomass production and protein content, reaching 1.42 and 0.74 g L-1 and 57.04 +/- 0.04% and 52.19 +/- 0.02%, respectively, in the treated effluent. Therefore, it was concluded that this bioremediation approach using the 1.0 g L-1 alginate pretreatment followed by microalgal cultivation (C. sorokiniana and S. vacuolatus) successfully treated the industrial effluent, representing a promising protocol for bioremediation practices.
+SN  - 0921-8971
+SN  - 1573-5176
+DA  - AUG
+PY  - 2022
+VL  - 34
+IS  - 4
+SP  - 1931
+EP  - 1941
+DO  - 10.1007/s10811-022-02765-4
+C6  - MAY 2022
+AN  - WOS:000802150400002
+ER  -
+
+TY  - JOUR
+AU  - Gad, M
+AU  - Abou El-Safa, MM
+AU  - Farouk, M
+AU  - Hussein, H
+AU  - Alnemari, AM
+AU  - Elsayed, S
+AU  - Khalifa, MM
+AU  - Moghanm, FS
+AU  - Eid, EM
+AU  - Saleh, AH
+TI  - Integration of Water Quality Indices and Multivariate Modeling for Assessing Surface Water Quality in Qaroun Lake, Egypt
+T2  - WATER
+AB  - Water quality has deteriorated in recent years as a result of rising population and unplanned development, impacting ecosystem health. The water quality parameters of Qaroun Lake are contaminated to varying degrees, particularly for aquatic life consumption. For that, the objective of this work is to improve the assessments of surface water quality and to determine the different geo-environmental parameters affecting the lake environmental system in Qaroun Lake utilizing the weighted arithmetic water quality index (WAWQI) and four pollution indices (heavy metal pollution index (HPI), metal index (MI), contamination index (C-d), and pollution index (PI), that are enhanced by multivariate analyses as cluster analysis (CA), principal component analysis (PCA), and support vector machine regression (SVMR). Surface water samples were collected at 16 different locations from the lake during years 2018 and 2019. Thirteen physiochemical parameters were measured and used to calculate water quality indices (WQIs). The WQIs of Qaroun Lake such WAWQI, HPI, MI, C-d, PI revealed a different degree of contamination, with respect to aquatic life utilization. The WQIs result revealed that surface water in the lake is unsuitable, high polluted, and seriously affected by pollution for an aquatic environment. The PI findings revealed that surface water samples of Qaroun Lake were significantly impacted by Al, moderately affected by Cd and Cu, and while slightly affected by Zn due to uncontrolled releases of domestic and industrial wastewater. Furthermore, increasing salinity accelerates the deterioration of the lake aquatic environment. Therefore, sewage and drainage wastewater should be treated before discharging into the lake. The SVMR models based on physiochemical parameters presented the highest performance as an alternative method to predict the WQIs. For example, the calibration (Val.) and the validation (Val.) models performed best in assessing the WQIs with R-2 (0.99) and with R-2 (0.97-0.99), respectively. Finally, a combination of WQIs, CA, PCA, and SVMR approaches could be employed to assess surface water quality in Qaroun Lake.
+SN  - 2073-4441
+DA  - AUG
+PY  - 2021
+VL  - 13
+IS  - 16
+C7  - 2258
+DO  - 10.3390/w13162258
+AN  - WOS:000689913000001
+ER  -
+
+TY  - JOUR
+AU  - Al-Afify, ADG
+AU  - Abdo, MH
+AU  - Othman, AA
+AU  - Abdel-Satar, AM
+TI  - Water quality assessment of Wadi El-Rayan Lakes, Egypt: Utilizing pollution indices and indicator bacteria
+T2  - ENVIRONMENTAL PROGRESS & SUSTAINABLE ENERGY
+AB  - The Wadi El-Rayan depression, a protected area in Egypt's Western Desert southwest of Cairo, contains two man-made lakes that serve as reservoirs for agricultural wastewater while supporting fisheries and irrigation. This study assessed their water quality, including heavy metals and microbiological parameters, using the Water quality index (WQI) and heavy metal pollution indices to evaluate suitability for aquatic life. Microbiological analysis found that total coliform, fecal coliform, and fecal streptococci levels at most sites were within acceptable limits for aquatic organisms. The Upper Lake demonstrated fair water quality (WQI = 52-78), while the Lower Lake was of medium quality (WQI = 50-66) and exhibited higher total dissolved solids. Heavy metal pollution was also more pronounced in the Lower Lake. The primary threat to the Upper Lake is effluent from the El-Wadi Drain, which degrades water quality through intensive agricultural discharge. The Lower Lake faces additional ecological stress from a shrinking surface area due to agricultural encroachment and sand dunes. To prevent further degradation, immediate actions, such as optimizing water allocation and establishing a robust water quality monitoring program for the lakes and the drain, are critical. This study underscores the potential for effective water resource conservation and calls for an integrated effort among policymakers, industries, and communities to ensure a sustainable water future.
+SN  - 1944-7442
+SN  - 1944-7450
+DA  - 2026 JAN 21
+PY  - 2026
+DO  - 10.1002/ep.70327
+C6  - JAN 2026
+AN  - WOS:001666369000001
+ER  -
+
+TY  - JOUR
+AU  - Shreadah, MA
+AU  - El-Rayis, OA
+AU  - Shaaban, NA
+AU  - Hamdan, AM
+TI  - Water quality assessment and phosphorus budget of a lake (Mariut, Egypt) after diversion of wastewaters effluents
+T2  - ENVIRONMENTAL SCIENCE AND POLLUTION RESEARCH
+AB  - The water quality of Lake Mariut has been deteriorated for about 5 decades due to continuous discharge of agricultural, municipal, and industrial wastes from Alexandria City and the adjacent land. During the past two decades, some steps were taken for rehabilitation of the lake through primary treatment of the discharged wastes and insulation of the polluted wastewater of QD from the water body in the main basin of the lake. Several parameters of water quality at the surface and near bottom were measured at twelve locations during winter (January) and summer (August) of 2013 and 2014. The present study revealed that the lake water appeared to be well aerated but still containing high concentrations of N and P and suffering hyper-eutrophic conditions. The water quality index (WQI) reflected medium condition in the lake and bad condition in the diverted drains. The P-budget calculation displayed that TP input into the LMMB from UDus and resuspension process from sediments exceeded the output by out flowing at UDds and settling.
+SN  - 0944-1344
+SN  - 1614-7499
+DA  - JUL
+PY  - 2020
+VL  - 27
+IS  - 21
+SP  - 26786
+EP  - 26799
+DO  - 10.1007/s11356-020-08878-y
+C6  - MAY 2020
+AN  - WOS:000531519800002
+ER  -
+
+TY  - JOUR
+AU  - Attallah, MI
+AU  - Atta, RR
+AU  - Abd El-Gwad, MH
+AU  - Abd El-Hamid, HT
+TI  - Environmental Analytical Assessment of Heavy Metals and Water Quality of the Nile River (Damietta Branch) D , Egypt
+T2  - JOURNAL OF COASTAL CONSERVATION
+AB  - This study evaluates water quality and heavy metal contamination in the Nile River, Damietta branch, Egypt, focusing on surface water and sediment sites. Water quality parameters, as pH, total nitrogen (TN), total phosphorus (TP), organic matter (OM), chemical oxygen demand (COD), and salinity, were analyzed, revealing variations influenced by anthropogenic activities such as agricultural runoff and wastewater discharge. Heavy metal concentrations, particularly cadmium (Cd), lead (Pb), and nickel (Ni), exhibited significant variability, with elevated levels indicating severe pollution from industrial, agricultural, and urban sources. Iron (Fe) concentrations exceeded safe limits, reflecting potential industrial discharge or natural contributions. Enrichment factor (EF) and geo-accumulation index (Igeo) analyses identified anthropogenic influences, with industrial and urban areas showing high metal enrichment, especially for Cd, Pb, and Zn. Contamination factor (CF) results highlighted cadmium as a critical pollutant, posing risks to ecosystems and human health. Pollution load index (PLI) values indicated no overall significant pollution, but specific sites exhibited high contamination, emphasizing the need for targeted remediation. Risk index (RI) analysis identified areas with critical ecological threats from toxic metals. Multivariate statistical analyses as principal component analysis (PCA) revealed common anthropogenic sources for the metals, primarily industrial, agricultural, and household activities. These findings underscore the necessity for effective pollution management in industrialized and agricultural regions to safeguard water quality and ecosystem health. The spatial variability of contamination highlights the complexity of pollution sources and the importance of ongoing monitoring and control. This study emphasizes the critical role of environmental oversight in protecting aquatic ecosystems and public health.
+SN  - 1400-0350
+SN  - 1874-7841
+DA  - DEC 2
+PY  - 2025
+VL  - 29
+IS  - 6
+C7  - 87
+DO  - 10.1007/s11852-025-01151-9
+AN  - WOS:001628399900001
+ER  -
+
+TY  - JOUR
+AU  - Saad, M
+AU  - Elbeih, S
+AU  - Rahman, EA
+AU  - Abu Salem, HS
+AU  - Ibrahim, M
+AU  - El-Bastamy, E
+TI  - Spectral Indices Based Study to Evaluate and Model Surface Water Quality of Beni Suef Governorate, Egypt
+T2  - EGYPTIAN JOURNAL OF CHEMISTRY
+AB  - Beni Suef governorate is one of highly population density areas in northern Upper Egypt. The surface water in Beni Suef district suffer from pollution due to the impact of anthropogenic activities such as usage of fertilizers and pesticide, waste disposal, industrial wastes and wastewater. The present study aims to estimate the Water Quality Index (WQI) and concentration of some other parameters through applying water quality estimation models based on Remote Sensing techniques applied on Landsat 8 OLI satellite images. Thirty-four points distributed among the study area are used for the analysis and to compare the data with the results obtained from analyzing water samples tested in the laboratory to investigate the feasibility of utilizing remote sensing data to identify water quality. In the present study, integrated technologies of remote sensing and water quality have been successfully utilized to assess water pollution in the study area and give an explanation for the influence of urbanization, cultivation and other human activities on water quality. The results showed that there are four classes of WQI for surface water samples, about 6 % belong to the excellent class, 65% to good class, 20.6% to poor class and the rest of samples belong to very poor class, while no samples belong to unsuitable class. It could be noted that the very poor category of WQI belongs to Bahr Yusef Canal. on other hand the main classes obtained from the supervised classification show that the agricultural land dominated the whole study area with 75%, which might have an impact on water quality in the study area. The second dominant class is represented by urban areas with 11%. The third class was bare land with 10 %, which are distributed in several separate parts in the study area. The fourth class represented by water bodies with 4%. The most appropriate models which calculated from water indices, band ratios and combination bands of the satellite image for the study area are very significant to detect water quality parameters. They also show the same results as the set of field data which measured from the laboratory tests. It is recommended to continue in the study of water quality by remote sensing techniques.
+SN  - 0449-2285
+SN  - 2357-0245
+DA  - OCT
+PY  - 2022
+VL  - 65
+IS  - 10
+SP  - 631
+EP  - 645
+DO  - 10.21608/EJCHEM.2022.112759.5121
+AN  - WOS:001122811300061
+ER  -
+
+TY  - JOUR
+AU  - Al-Falal, ANA
+AU  - Elsayed, S
+AU  - El Fadaly, EA
+AU  - Gaagai, A
+AU  - Aouissi, HA
+AU  - Abd El-baki, MS
+AU  - Eid, MH
+AU  - Elwakeel, AE
+AU  - Yaseen, ZM
+AU  - Elsherbiny, O
+AU  - Eltahir, EI
+AU  - Gad, M
+TI  - Aquatic system assessment of potentially toxic elements in El Manzala Lake, Egypt: A statistical and machine learning approach
+T2  - RESULTS IN ENGINEERING
+AB  - This study aimed to assess and predict the surface water quality of Manzala Lake, Egypt, and identify the geoenvironmental factors affecting its ecosystem. An Aquatic Water Quality Index (AWQI) was developed alongside four pollution indices (PIs): Heavy Metal Pollution Index (HPI), Pollution Index (PI), Contamination Index (CI), and Metal Index (MI). These indices were refined using multivariate techniques, such as Principal Component Analysis (PCA) and Cluster Analysis (CA). Additionally, six machine learning models, including Multiple Linear Regression (MLR), Decision Tree (DT), Random Forest (RF), Extreme Gradient Boosting (XGBoost), Adaptive Boosting Regression (AdaBoost), and Multilayer Perceptron (MLP), were developed to predict water quality parameters. Water samples, collected over the 2020/2021 and 2021/2022 periods, included sixteen physicochemical parameters for index calculation. The AWQI result of 98.79 indicated severe pollution, rendering the lake's surface waters unsuitable and detrimental to the aquatic environment. The HPI, MI, and CI values were 88.84, 4.22, and -3.78, respectively, showing varying contamination levels. Cadmium (Cd) and copper (Cu) had the most significant effects, with moderate contributions from zinc (Zn), nickel (Ni), chromium (Cr), lead (Pb), and manganese (Mn), and minor impacts from iron (Fe). The outcomes demonstrated that MLP and DT are the top-performing models for predicting water quality indices. MLP demonstrated exceptional performance for MI (validation RMSE = 0.06, R2 = 0.99) and CI (RMSE = 0.13, R2 = 0.99). Meanwhile, DT achieved optimal validation results for AWQI (RMSE = 6.29, R2 = 0.95) and HPI (RMSE = 9.72, R2 = 0.93). Spatial distribution maps revealed that pollution was most severe in the southeastern region of the lake, near the Bahr El-Baqar drain, due to untreated wastewater discharges. Multivariate statistical analysis identified nutrient loading and industrial discharges as the primary drivers of water quality degradation.
+SN  - 2590-1230
+DA  - JUN
+PY  - 2025
+VL  - 26
+C7  - 105027
+DO  - 10.1016/j.rineng.2025.105027
+C6  - MAY 2025
+AN  - WOS:001490652100013
+ER  -
+
+TY  - JOUR
+AU  - Alhaithloul, HAS
+AU  - Soliman, KG
+AU  - Ibrahim, AH
+AU  - Abdulmajeed, AM
+AU  - Alsirhani, AM
+AU  - Abdein, MA
+AU  - Alqahtani, MM
+AU  - Albalwe, FM
+AU  - Tahir, M
+AU  - Elshamy, MM
+AU  - Kedra, EGA
+AU  - Zayed, GA
+AU  - Al-Hamed, AMA
+TI  - Evaluation of the Water Quality Index of some Drains Linked to the Bahr El-Baqar Drain and Study of Heavy Metals in Vegetables Grown Around Them and Their Potential Risks to the Health
+T2  - WATER AIR AND SOIL POLLUTION
+AB  - The study aimed to evaluate the water quality index (WQI) and the relationship between total dissolved solids (TDS) and other major elements in drainage waters associated with the Bahr El-Baqar drain in Egypt. The findings indicated that all examined drainage waters were classified as non-sodic, with the Bahr El-Baqar drain's water deemed suitable for agricultural use. The residual sodium carbonate (RSC) values ranged from -3.1 to -1.15 mmol L-1, averaging -2.04 mmol L-1. While the Bahr El-Baqar drain was suitable for irrigation, the drains from Sheeben Al-Qanter, Belbais, and Jabal Al-Asfar presented medium hazards, necessitating specific usage restrictions based on the drain. The study recommended the use of Al-Qalubiya main drain water with caution, particularly avoiding salt-sensitive plants in light-textured or moderately permeable soils. Conversely, plants with slight salt sensitivity could be irrigated with water from the Belbais, Sheeben Al-Qanter, and Bahr El-Baqar drains, provided they were grown in soils with moderate to high porosity and mild salt leaching. For the Al-Qulzm, Khousos, and Jabal Al-Asfar drains, it was advised to irrigate salt-tolerant plants using appropriate salinity management techniques, particularly in highly permeable soils. The methodology included rigorous sampling and analysis of various water quality parameters, adhering to established protocols to ensure accurate results. All things considered, the average daily consumption of HMs is assessed to be below the desirable and advised levels. Additionally, the average weekly intake of hazardous metals was significantly lower than the provisional tolerated weekly intake (PTWI).
+SN  - 0049-6979
+SN  - 1573-2932
+DA  - JUN 2
+PY  - 2025
+VL  - 236
+IS  - 8
+C7  - 539
+DO  - 10.1007/s11270-025-08110-y
+AN  - WOS:001501313000015
+ER  -
+
+TY  - JOUR
+AU  - Wahaab, RA
+AU  - Salah, A
+AU  - Grischek, T
+TI  - Water Quality Changes during the Initial Operating Phase of Riverbank Filtration Sites in Upper Egypt
+T2  - WATER
+AB  - To meet the increasing water demand and to provide safe drinking water in Egypt, the Holding Company for Water and Wastewater (HCWW) and its affiliated companies have started a program to develop riverbank filtration (RBF) sites in all Egyptian governorates. The paper gives an overview of water quality changes as a result of RBF, during the initial phase of operation at three sites in Upper Egypt, between 2015 and 2018. Significant changes were observed for chloride, sulfate, iron, manganese, ammonium, and in the bacterial counts. After the initiation of pumping from the RBF wells, it took 2 to 8 months until stable water quality was observed for the hydrochemical parameters and 2 to 14 months for the microbiological parameters. The results showed that RBF wells should be operated continuously, to maintain the advantage of lower Fe and Mn concentrations achieved by the wash-out effect in the aquifer zone, between the river bank and the RBF wells.
+SN  - 2073-4441
+DA  - JUN
+PY  - 2019
+VL  - 11
+IS  - 6
+C7  - 1258
+DO  - 10.3390/w11061258
+AN  - WOS:000475346300146
+ER  -
+
+TY  - JOUR
+AU  - Gabr, ME
+AU  - Soussa, H
+TI  - Assessing surface water uses by water quality index: application of Qalyubia Governorate, Southeast Nile Delta, Egypt
+T2  - APPLIED WATER SCIENCE
+AB  - In this study, water quality index (WQI) was applied at one of the most crowded Nile reaches surroundings in Egypt to investigate its impacts on different water uses. Twelve sites are selected for monitoring (S1-S12) within the irrigation system network of the Qalyubia Governorate, and water samples from these locations in 2021 were collected, analyzed, assessed, and compared to analyze water quality data collected in 2014 in light of the Egyptian permissible water quality limits regarding the drinking and irrigation uses. These two main sets of data were chosen to emphasize the change in WQI within this period, denoting the time before the epidemic COVID19 and after the lockdown of the epidemic in 2021 in the study area. Fifteen physicochemical water parameters were measured. The results show that the WQI for the surface water monitoring sites is classified as good quality except for S8, which showed a poor water quality type. In addition, S2 has recorded a BOD concentration of 6.4 mg/L, which is slightly above the Egyptian limit (6 mg/L). Also, S8 recorded a slight increase in Fe, Mn, and F compared to permissible concentrations. TDS varies between 258.08, 318, and (249 +/- 18.2) mg/L for minimum, maximum, and average +/- standard deviation, respectively, indicating suitable irrigation water. The study suggests that surface water can be used to irrigate crops, but it should be purified before being used for drinking purposes. A comparison of the water quality parameters for the years 2014 and 2021 for the sites S1, S4, S5, S7, S9, and S10 reveals an increase in water quality from poor (2014) to good (2021). Therefore, the poor water quality in 2014 can be referred the effect of inadequate sewage treatment, industrial wastewater flows, and urban runoff discharge, which had been decreased with the decrease in different activities during the epidemic period and lockdown.
+SN  - 2190-5487
+SN  - 2190-5495
+DA  - SEP
+PY  - 2023
+VL  - 13
+IS  - 9
+C7  - 181
+DO  - 10.1007/s13201-023-01994-3
+AN  - WOS:001057898200001
+ER  -
+
+TY  - JOUR
+AU  - Aboukila, EF
+TI  - The effect of industrial activities on the heavy metals contamination of irrigation waters, soils, and plants in Kafr El-Dawar district, Egypt
+T2  - DESALINATION AND WATER TREATMENT
+CP  - 14th Water-Sciences-and-Technology-Association (WSTA) Gulf Water Conference - Water in the GCC... Towards Economic Efficiency and Financial Sustainability
+AB  - The aim of this research was to evaluate the effect of industrial activities on the heavy metal contamination of irrigation water, soils, and plants in Kafr El-Dawar district, Egypt. An environmental monitoring of the pollution sources carried out in the study area through collection and analyses of water, soils, and plant samples in the representative locations. The results revealed that: (a) The qualities of all measured parameters of the fresh Mahmoudia canal water were within the recommended limits; (b) The amounts of heavy metals in Kafr El-Dawar drain water before receiving the outlet effluents of industrial companies ranged from 3 to 4 times higher than those in Mahmoudia canal; (c) The concentrations of heavy metals in the industrial outlet waste effluents for all studied companies were much higher than the permissible limits; (d) The concentrations of heavy metals at the mixing points between the industrial waste effluents and Kafr El-Dawar drain water were relatively low than that of the industrial outlet waste effluents, but still very high compared to that of Kafr El-Dawar drain water and permissible limits; (e) Heavy metals contents in soils adjacent to industrial companies were very high compared with that irrigated from Mahmoudia canal; (f) Soils adjacent to Textile and Spinning Company had toxic level of Cd, while the soils adjacent to Tinting and Chemicals, Industrial Silk Egyptian, and Al-Bayda Dyers Companies had toxic level of Pb, Cd, and Zn; g) The grown plants in Textile and Spinning soil had toxic level of Ni, plants grown in Tinting and Chemicals and Al-Bayda Dyers soils suffer from Pb, Ni, and Co toxicity, while the growing plants in industrial Silk soil suffer from Pb and Ni toxicity.
+SN  - 1944-3994
+SN  - 1944-3986
+DA  - OCT
+PY  - 2022
+VL  - 273
+SP  - 104
+EP  - 113
+DO  - 10.5004/dwt.2022.28224
+AN  - WOS:000969195000010
+ER  -
+
+TY  - JOUR
+AU  - Nasr, FA
+AU  - El-Shafai, SA
+AU  - Abdelfadil, AS
+AU  - Ibrahim, HS
+AU  - Hemdan, BA
+TI  - Potential use of treated domestic sewage for cultivation of biofuel crops in Egypt
+T2  - INTERNATIONAL JOURNAL OF ENVIRONMENTAL SCIENCE AND TECHNOLOGY
+AB  - Sewage treatment in a biological compact unit and effluent reuse for cultivation of Jojoba, Jatropha and Castor beans was examined. The biological compact unit includes three zones: settling and anaerobic, aerobic biofilm and final sedimentation. Quality of raw sewage and treated effluents was monitored. Impact of water quality on growth rate of biofuel crops and soil properties was investigated. Reuse of raw sewage for irrigation of biofuel crops has major impact on microbial quality and heavy metals concentration of irrigated soil. Sequence of heavy metals accumulation in the soil was Zn > Cu > Cr > Pb. Castor beans irrigated with the final effluent has the highest growth rate and crop yield followed by Jatropha and Jojoba. Growing Castor beans using treated sewage is economically feasible since the plant produces harvestable seeds during the first year and thereafter. Castor beans yield was highest (1.78 ton/ha) with the final effluent. Estimated market price is $1241/ha.
+SN  - 1735-1472
+SN  - 1735-2630
+DA  - NOV
+PY  - 2019
+VL  - 16
+IS  - 11
+SP  - 7433
+EP  - 7442
+DO  - 10.1007/s13762-018-2101-4
+AN  - WOS:000489337200082
+ER  -
+
+TY  - JOUR
+AU  - Nassar, WO
+AU  - Hosny, R
+AU  - Ghareeb, M
+AU  - Abd-Elhamid, HF
+AU  - Zelenáková, M
+AU  - Gad, M
+TI  - Assessment of Groundwater Quality and Contamination Hazardous using Water Quality Index and Physicochemical Analysis in Assiut Governorate, Upper Egypt
+T2  - WATER AIR AND SOIL POLLUTION
+AB  - The main water resources for Egypt are the River of the Nile and groundwater. Evaluating and assessing these vital resources is crucial for liable usage and meeting the growing demand for water. In Assiut area, groundwater stands as the second most significant freshwater source, serving all sectors including industrial sector, agricultural sector, and lastly domestic sector. Unfortunately, the groundwater in Assiut governorate face the imminent threat of contamination, primarily due to agricultural and other activities. A hydrochemical investigation was conducted graphically and spatially within GIS environment in the limestone Eocene aquifer of the designated study area. This research involved the collection and analysis of twelve groundwater samples to realize the physiochemical characteristics, providing insights into the hydrochemistry of the water. The assessment of water quality involved evaluating 16 parameter and comparing them to drinking water and irrigation standards set by both the Organization of World Health (WHO) and the Egyptian Specifications (ES). In this study 8 main parameters are selected due to their importance which are; Electrical Conductivity (EC), pH, Total Dissolved Solids (TDS), Nitrate (NO3-) and Fluoride (F-). The analysis indicates that the groundwater is not entirely suitable for drinking, particularly concerning TDS, Chemical Oxygen Demand (COD), and Total Organic Carbon (TOC). In certain samples, the parameters concentrations surpass the allowable limits defined by both WHO and ES. This is due to the increase in domestic and industrial wastewater discharge the stretch, as well as other harmful anthropogenic activities, and human interventions. GIS-based spatial analysis successfully identified vulnerable areas where groundwater contamination is most severe. Elevated levels of TDS, COD, and TOC were found in several locations, posing risks for domestic use and irrigation. The Piper diagram analysis indicated that the predominant water type is calcium-chloride-bicarbonate, suggesting groundwater is influenced by precipitation and water-rock interactions with carbonate rocks. The Water Quality Index (WQI) analysis was applied, showing that the northern part near the New Assiut Barrage (samples 10 and 11) exhibits a high degree of contamination, making the water unsuitable for drinking according to WHO and Egyptian standards. The findings of this study could help the policymakers to take the suitable action to protect people and animals' health form contaminated water.
+SN  - 0049-6979
+SN  - 1573-2932
+DA  - MAR
+PY  - 2025
+VL  - 236
+IS  - 3
+C7  - 164
+DO  - 10.1007/s11270-025-07789-3
+AN  - WOS:001444152100002
+ER  -
+

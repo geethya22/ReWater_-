@@ -1,0 +1,244 @@
+﻿TY  - JOUR
+AU  - Al-Obaidi, BHK
+AU  - Al-Sulaiman, AM
+TI  - ASSESSMENT OF MUNICIPAL WASTEWATER TREATMENT USING SEQUENCING BATCH REACTOR UNDER REAL OPERATION CONDITIONS
+T2  - JOURNAL OF ENGINEERING SCIENCE AND TECHNOLOGY
+AB  - The Sequencing Batch Reactor system (SBR) is a major component of the municipal wastewater biological treatment system and water reclamation that provides high-quality water that could be reused in restricted plants that which require large quantities of water despite the lack of water. The research aims to investigate the performance of a pilot plant SBR unit under real operation conditions that was installed and operated in Al-Rustamiya Wastewater Treatment Plant (WWTP), Baghdad, Iraq. Results showed that the BOD5/COD ratio of the raw wastewater was within the average value at 0.66 emphasizing the organic nature of the influent flow and hence the amenability to biological treatment. The results also ensured that the treatment process improvement occurred by increasing the detention time for settling of up to 4.5 hr under real operating conditions. The removal of BOD5 and COD resulting from the treatment process of the SBR system reached 86% and 84% respectively, and the final effluent characteristics of SBR for 4 hr after settling time 3 and 4 hrs were within reuse within permissible limits for Iraqi quality standards for irrigation reuse (IQS-2012).
+SN  - 1823-4690
+DA  - APR
+PY  - 2021
+VL  - 16
+IS  - 2
+SP  - 1019
+EP  - 1029
+AN  - WOS:000664124300010
+ER  -
+
+TY  - JOUR
+AU  - Issa, HM
+TI  - Optimization of Wastewater Treatment Plant Design using Process Dynamic Simulation: A Case Study from Kurdistan, Iraq
+T2  - ARO-THE SCIENTIFIC JOURNAL OF KOYA UNIVERSITY
+AB  - Satisfactory effluent characteristics are indispensable to evaluate the performance of any wastewater treatment plant (WWTP) design. Dynamic simulation software has a great role in pursuing this objective, in which an efficient and cost-effective design is constantly performed. In this study, a dynamic simulator sewage treatment operation analysis over time (STOAT) has been used under certain influent conditions to optimize design possibilities for modifying an existing primary WWTP College of Engineering Wastewater Treatment Plant (COEWWTP) at Erbil, Kurdistan, Iraq. The optimization was established on the basis of total suspended solids (TSS) and biochemical oxygen demand (BOD) characteristics in the effluent. Two alternative design schemes were proposed; trickling biofilter and aeration basin. In the dynamic simulation for the investigated design schemes, the predicted effluent profile showed that each of the existing and trickling biofilter processes has failed to correspond to the valid effluent limitation, whereas predicted results of the aeration basin exhibited an effluent profile that meets TSS and BOD allowable limits. Different simulation models have been implemented by STOAT to simulate treatment processes in studied design approaches: ASAL 1 model; BOD model; BOD semi-dynamic model; and SSED 1 model. This study offers an additional understanding of WWTP design and facilitates the application of dynamic simulators as tools for wastewater treatment development in Kurdistan.
+SN  - 2307-549X
+SN  - 2410-9355
+PY  - 2019
+VL  - 7
+IS  - 1
+SP  - 59
+EP  - 66
+DO  - 10.14500/aro.10488
+AN  - WOS:000483187000010
+ER  -
+
+TY  - JOUR
+AU  - Al-Khafaji, SA
+AU  - Al-Rekabi, WS
+AU  - Abbas, SA
+TI  - Evaluation of the Efficiency of the AL-Mauany Hospital Sewage Treatment Plant in Basrah City
+T2  - JOURNAL OF ECOLOGICAL ENGINEERING
+AB  - This study focuses on assessing the sewage characteristics and performance of the Hospital Wastewater Treatment Plant for AL-Mauany hospital in Basrah Governorate. Samples were taken from wastewater treatment plants (WWTP) waste and tested for pollutants using (APHA) procedures and compared to standard criteria. COD, BOD, temperature, EC, TSS, and TDS were all tested in the laboratory. DO, NH3, and NO3 were chosen as effluent quality indicators. Identical to the standard limits in Iraqi Standard Specification, despite some of them experiencing a minor modification during the treatment stages. But for COD and BOD, which exceeded the permissible limit despite the high removal efficiency, because the values at the entrance were high because they came from hospital waste, where the values at the influent were for COD 665.4 mg/l and 504.6 mg/l, while the BOD values were 283.6 mg/l and 171.2 mg/l in summer and winter, respectively, while the effluent values were 129.7 and 102.8 for COD and 73.4 and 53.8 for BOD. As well as for the NO3-N results for the effluent, which was unstable inflow and effluent, but in no way did it exceed the Iraqi effluent which was 50 mg/l.
+SN  - 2299-8993
+PY  - 2023
+VL  - 24
+IS  - 10
+SP  - 205
+EP  - 213
+DO  - 10.12911/22998993/170085
+AN  - WOS:001108535000018
+ER  -
+
+TY  - JOUR
+AU  - Abbas, AA
+AU  - Yousif, YT
+AU  - Almutter, HH
+TI  - Evaluation of Al-Thagher Wastewater Treatment Plant
+T2  - PERIODICA POLYTECHNICA-CIVIL ENGINEERING
+AB  - This study aims to evaluate the performance of the sewage treatment plant in Al-Thagher city, in the north of Basrah governorate, the southern part of Iraq. The plant's performance was estimated based on an analysis of influent and effluent wastewater quality data that represented the monthly averages from Feb. 2017 to Dec. 2018. The results show that the values of temperature (T), pH, ammonia (NH3-N), chemical oxygen demand (COD) and biological oxygen demand (BOD) in all collected samples from the effluent of the plant met the Iraqi water quality standard (IWQS), whereas the values of electrical conductivity (EC), total dissolved solids (TDS), total suspended solids (TSS), sulfate (SO4-2), chloride (Cl-1) and phosphate (PO4-P) met the Iraqi water quality standard (IWQS) in some months and did not meet the standard in other months. The average removal efficiencies were in the following order: COD (77.12%) > BOD (77.03%) > TSS (62.26%) > NH3-N (59.99%) > PO4-P (12.42%) > Cl-1 (1.97%). The removal percentages for the remaining parameters had negative values. The Canadian Council of Ministers of the Environment water quality index (CCME WQI) value of the treated water was 51.80 and classified as "marginal." The coefficients of determination between each parameter in influent or effluent were calculated. Finally, linear regression equations between these parameters were formulated so that the value of one parameter could be used to predict the value of a different parameter.
+SN  - 0553-6626
+PY  - 2022
+VL  - 66
+IS  - 1
+SP  - 112
+EP  - 126
+DO  - 10.3311/PPci.18513
+AN  - WOS:000744189100010
+ER  -
+
+TY  - JOUR
+AU  - Aldahy, DH
+AU  - Ibrahim, MA
+TI  - ARTIFICIAL NEURAL NETWORKS MODELLING FOR AL-RUSTUMIYA WASTWATER TREATMENT PLANT IN BAGHDAD
+T2  - 3C EMPRESA
+AB  - In the present research, Artificial Neural Networks (ANNs) were developed for modelling the performance of Al-Rustamiya wastewater treatment plant, Baghdad, Iraq. There were created two models and the outputs were the removal efficiency of BOD and COD parameters. Four main input parameters were selected for modelling, namely Total suspended solids (TSS), Total dissolved solids (TDS), chloride ion (Cl-), and pH. Influent and effluent concentrations of the parameters were collected from Mayoralty of Baghdad for the period from 2011 to 2021. The results of the modelling were in terms of mean square error (MSE) and correlation coefficient (R). The results indicated that the ANNs models were accurately able to predict the removal of the BOD, and COD, and the optimum topology of the ANNs is obtained at 13 neurons in the hidden layer for both with 3.09 MSE, 0.96 and 4.28 MSE, 0.96 R for BOD and COD respectively.
+SN  - 2254-3376
+DA  - JAN-MAR
+PY  - 2023
+VL  - 12
+IS  - 1
+SP  - 257
+EP  - 271
+DO  - 10.17993/3cemp.2023.120151.257-271
+AN  - WOS:000933915300013
+ER  -
+
+TY  - JOUR
+AU  - Ahmed, AM
+AU  - Kareem, SL
+TI  - Complementary removal of municipal pollutants via biochar-amended wetlands planted with Lemna minor and Arundo donax
+T2  - INTERNATIONAL JOURNAL OF PHYTOREMEDIATION
+AB  - This study evaluates the treatment performance of pilot-scale vertical subsurface flow constructed wetlands (VSSF CWs) for decentralized municipal wastewater management in Iraq's arid and semi-arid regions. Two vegetated systems-VFpL (Lemna minor) and VFpA (Arundo donax)-were assessed against an unplanted control (VF) in Al-Midhatiya, Babylon, Iraq. Each unit (0.82 m diameter x 0.80 m depth) operated in batch mode between November 2024 and March 2025, with a hydraulic retention time (HRT) of 5 days, extended to 8 days for nutrient removal. The influent rate averaged 0.0527 +/- 0.012 m(3)/day, simulating real-world decentralized flow conditions. All wetland beds were filled with gravel amended by locally sourced date palm frond biochar, selected for its high porosity, mineral content, and functional group diversity. FTIR, SEM, and XRD analyses confirmed the presence of surface-active groups (e.g., carboxyl, hydroxyl), crystalline phases such as quartz and calcite, and microstructural changes associated with microbial colonization. Spectral shifts and morphological smoothing in the planted units reflected strong microbial-root interactions and biofilm formation. Treatment performance was superior in vegetated systems: VFpL achieved 86.2% (COD), 93.3% (BOD), 71.8% (TN), 71% (TP), and 86.2% (TSS) removal, while VFpA recorded 84.3%, 91%, 68.4%, 73.4%, and 89.2%, respectively. TDS removal was moderate (26.7% VFpL, 29.3% VFpA). The unplanted VF exhibited significantly lower efficiency. Statistical analysis via one-way ANOVA (p < 0.001) confirmed the enhanced performance of biochar-plant-integrated VSSF CWs as a sustainable approach for wastewater treatment in water-scarce environments.
+SN  - 1522-6514
+SN  - 1549-7879
+DA  - 2026 FEB 11
+PY  - 2026
+DO  - 10.1080/15226514.2026.2627325
+C6  - FEB 2026
+AN  - WOS:001690160600001
+ER  -
+
+TY  - JOUR
+AU  - Jasem, HM
+AU  - Khudair, KM
+TI  - Pilot Plant Study on Biological Treatment of Domestic Sewage Using Biopipe System
+T2  - JOURNAL OF ECOLOGICAL ENGINEERING
+AB  - The Biopipe system is the first biological wastewater treatment system designed to remove carbonaceous and nitrogenous substances entirely within a pipe. The transformation mechanisms in the Biopipe system can be modelled using a physical model, and several experiments have been carried out to this study. The experimental work was carried out at the Al-Barakia wastewater treatment plant (BWWTP) in Iraq's Najaf governorate that will be done to obtain continuous source of sanitary sewage flow and thus, maintain the pilot plant operation. Two tanks, two pumps, a Flow Control and Measuring Device, PVC Pipes, and an Aeration System make up the physical model. Seeding using activated sludge from a similar plant, The Biopipe system requires 28 days to get steady results and maximal COD, TN and TSS removal efficiency. The tests were carried out on a Biopipe system with recirculation with different value of influent flow rate and different recirculation ratio. The most important findings of the Biopipe system application indicated that system is better for removing COD than TN. When the recirculation ratio was equal to 9, the removal efficiency of chemical oxygen demand (COD) and total nitrogen (TN) achieved 66.50% respectively. The dissolved oxygen concentration rises to 5.75 mg/l when the recirculation flow rate is increased to 216 m(3)/day. In addition, it was found that the removal efficiency of biodegradable organics can be enhanced in case of low influent flow rate and high recirculation flow rate.
+SN  - 2299-8993
+PY  - 2022
+VL  - 23
+IS  - 10
+SP  - 139
+EP  - 146
+DO  - 10.12911/22998993/152426
+AN  - WOS:000931992400014
+ER  -
+
+TY  - JOUR
+AU  - Arif, AUA
+AU  - Sorour, MT
+AU  - Aly, SA
+TI  - Cost analysis of activated sludge and membrane bioreactor WWTPs using CapdetWorks simulation program: Case study of Tikrit WWTP (middle Iraq)
+T2  - ALEXANDRIA ENGINEERING JOURNAL
+AB  - This paper aims to display benefits of applying economic modeling to predict the most economic treatment among three wastewater treatment plants containing conventional activated sludge without denitrification (CAS), conventional activated sludge with pre-denitrification (CAS-N), and membrane bioreactor (MBR) using CapdetWorks (v.3) simulation software. The software was run for each alternative with an average flow of 30,000 m(3)/d to calculate and evaluate the current worth costs of these WWTPs. Besides, the price per cubic meter of influent flow of the WWTPs has been evaluated. Tikrit WWTP was selected as a case study. Results demonstrated that the current worth cost of the MBR plant is higher than that for the CAS and CAS-N by about 57%, 42% respectively. Furthermore, the price per cubic meter of influent flow of the CAS plant is 0.2 $/m(3). Dissimilarity, costs of the CAS-N and MBR plants are 0.27 $/m(3) and 0.43 $/m(3) respectively. The low cost of the CAS comes with lower removal efficiencies in comparison to the CAS-N and MBR. Accordingly, the economic modeling is helpful to build and compare relative costs for treatment alternatives which lead to better engineering decisions and suitable selection of the appropriate treatment based on either cost or effluent quality. (C) 2020 The Authors. Published by Elsevier B.V. on behalf of Faculty of Engineering, Alexandria University.
+SN  - 1110-0168
+SN  - 2090-2670
+DA  - DEC
+PY  - 2020
+VL  - 59
+IS  - 6
+SP  - 4659
+EP  - 4667
+DO  - 10.1016/j.aej.2020.08.023
+AN  - WOS:000604967600003
+ER  -
+
+TY  - JOUR
+AU  - Khudhair, NA
+AU  - Nile, BK
+AU  - Al-Baidani, JH
+TI  - Evaluation of the operational performance of Karbala waste water treatment plant under variable flow using GPS-X model
+T2  - OPEN ENGINEERING
+AB  - As Karbala City is a religious tourism destination ,millions of tourists visit the city annually, so there is a high fluctuation of flow in the wastewater between the plants during the year. The aim of this study is to evaluate the performance of the wastewater treatment plant (WWTP) in Karbala, Iraq, in removing pollutants for different flowrates in five scenarios using the GPS-X model. The most important phase in modeling, which greatly impacts simulation accuracy, is characterizing the influent composition to meet the mass balance. As a result, the influent waste-water was initially described and thoroughly examined. The model has been calibrated, followed by the collected data's validation. The sensitivity of different stoichiometric and kinetic factors in the GPS-X was examined and screened to calibrate the model. To demonstrate the consistency between the simulated and measured data, the route mean square error was used in this instance. The result showed that the Karbala WWTP complies with Iraqi environmental regulations for water discharged to surface water or water for other uses and has an appropriate efficiency of wastewater treatment even if the flow entering the plant reaches the peak flow rate of 180,000/day. An improvement in orthophosphate removal efficiency was observed as the flow rate increased because of the contact time in the anaerobic basins, which gradually decreased as the flow increased until it reached the appropriate time for-PO(4)(3-)removal. The outcomes of the present study provide an impression to the operators of the treatment plant of the impact of fluctuating flow on the treatment plant. The developed model can also be used for future studies.
+SN  - 2391-5439
+DA  - MAR 4
+PY  - 2024
+VL  - 14
+IS  - 1
+C7  - 20220558
+DO  - 10.1515/eng-2022-0558
+AN  - WOS:001179517000001
+ER  -
+
+TY  - JOUR
+AU  - Mahmood, W
+AU  - Hatem, WA
+TI  - Performance assessment of Al-Rustumiah wastewater treatment plant using multivariate statistical technique
+T2  - APPLIED WATER SCIENCE
+AB  - An attempt has been made to assess the performance of the third expansion of the Al-Rustamiya wastewater treatment plant (WWTP). This plant serves approximately 1,500,000 people in east Baghdad city, the capital of Iraq, and the increase of the population in this part of the city has reached about 4 million which led to deterioration in their effluents quality. Furthermore, the plant has no improvement on their processing units. Al-Rustamiya WWTP uses a biological water treatment method known as the activated sludge process with an average wastewater treatment of about 300 million liters. In the present paper, a wastewater quality data of ten years has been subjected to a multivariate statistical technique to identify the most important factors that affect the performance of the plant and estimating its efficiency. The data was collected and examined by the central laboratory of the Al-Rustamiya wastewater treatment plant in the mayoralty of Baghdad. Factor Analysis has been used to assess the important water quality parameters: pH, Total Suspended Solids, Biochemical Oxygen Demand (BOD), and Chemical Oxygen Demand (COD). The results revealed that the major factor that affects the performance is the organic load of raw wastewater and the removal efficiency of the WWTP. Furthermore, the results present that the performance of the current plant system is acceptable exclude for the removal efficiency of BOD below the prescribed limit. As well as, The BOD and COD correlation can evaluate wastewater treatment plant efficiency, aid in prompt intervention, and monitor harmful substances.
+SN  - 2190-5487
+SN  - 2190-5495
+DA  - APR
+PY  - 2024
+VL  - 14
+IS  - 4
+C7  - 82
+DO  - 10.1007/s13201-024-02141-2
+AN  - WOS:001190591100004
+ER  -
+
+TY  - JOUR
+AU  - Issa, HM
+AU  - Alshatteri, AH
+TI  - Impacts of wastewater discharge from Kalar city on Diyala-Sirwan river water quality, Iraq: pollution evaluation, health risks of heavy metals contamination
+T2  - APPLIED WATER SCIENCE
+AB  - In this work, a comprehensive assessment has been performed to understand impact of wastewater discharge from Kalar city on water quality parameters of Diyala-Sirwan river, Iraq. Levels of physicochemical parameters of Ca, K, Na, Mg, pH, electrical conductivity, dissolved oxygen, total dissolved solid, turbidity, biological oxygen demand, and total hardness, and heavy metals of Fe, Mn, Ni, Cu, Zn, Hg, Al, Ba, Se, and As have been determined by inductively coupled plasma optical emission spectroscopy and other devices. Pollution indices, health risk assessment, and multivariate analysis have been applied to evaluate pollution intensity originated from wastewater discharge on river water quality at different locations, before and after the impact point. Pollution levels of slight to moderate have been identified using different indices for the river water at all sampling locations after the wastewater discharge point. Cluster and correlation analyses showed that the impact of wastewater discharge on the river water quality was occurring along the river within the study area. Non-carcinogenic health risk assessment for heavy metals in the river, indicating a potential risk, might on people's health, especially after discharge point. Furthermore, a significant effect of carcinogenic risk by heavy metals of As and Hg was recognized in the same area. This study thus helps to understand clearly the alteration that happened in the water quality of Diyala-Sirwan river due to the discharge of untreated wastewater from Kalar city.
+SN  - 2190-5487
+SN  - 2190-5495
+DA  - APR
+PY  - 2021
+VL  - 11
+IS  - 4
+C7  - 73
+DO  - 10.1007/s13201-021-01397-2
+AN  - WOS:000639107700002
+ER  -
+
+TY  - JOUR
+AU  - Alrawi, RAA
+AU  - Aziz, SQ
+AU  - Fakhrey, ES
+AU  - Omar, IA
+AU  - Shaheed, IM
+TI  - The effect of blackwater disposal on municipal wastewater and soil properties with potential solutions: erbil as a case study, Kurdistan Region, Iraq
+T2  - GLOBAL NEST JOURNAL
+AB  - Direct discharge of blackwater (BW) without treatment to the natural environment causes problems for the environment. The present research aimed to characterize of disposed BW, municipal wastewater (MWW), BW mixed with MWW (BWMWW) and the soil at the BW disposal site in Erbil City, Kurdistan Region, Iraq. Additionally, the impact of BW disposal on the surrounded soil and MWW was studied. Suitable treatments and solutions for the BW disposal was presented as well. To check the effect of BW on the boarded MWW and the soil; BW, MWW, BW mixed with MWW (BWMWW), polluted soil, and clean soil samples were collected and analyzed.Samples of BW, MWW, and BWMWW were tested for 27 physical-chemical and biological quality parameters such as pH, solids, color, dissolved oxygen, five day biochemical oxygen demand, chemical oxygen demand , ammonia, oxidation-reduction potential (ORP), sulphate, oil and grease, phosphate, Most probable number (M.P.N.) of coliform, Thermo tolerant, M.P.N. E.Coli ...etc. In contrast, soil samples were tested for 37 parameters, for instance pH, ORP, organic matter (OM), sulfite, Titanium, Vanadium, Chromium, Manganese, Iron, Cobalt, Nickel, Copper, Zinc, Gallium, Arsenic, Rubidium, Strontium, Yttrium, Zirconium, Molybdenum, Silver, Cadmium, Mercury, Lead, Thorium and Uranium. Statistically significant with high to very high positive correlations between parameters were obtained for both WW and soil samples. Results showed that direct disposal of BW resulted in increasing salinity in BWMWW and contaminated soil by 102.6 % and 200 %, respectively. While BW disposal caused doubling of OM value in the polluted soil. Impact of the BW disposal on the surrounded soil was higher than the effect on the MWW.
+SN  - 1790-7632
+DA  - NOV
+PY  - 2021
+VL  - 23
+IS  - 3
+SP  - 434
+EP  - 443
+DO  - 10.30955/gnj.003798
+AN  - WOS:000753901000015
+ER  -
+
+TY  - JOUR
+AU  - Aziz, SQ
+AU  - Omar, IA
+AU  - Bashir, MJK
+AU  - Mojiri, A
+TI  - Stage by stage design for primary, conventional activated sludge, SBR and MBBR units for residential wastewater treatment and reusing
+T2  - ADVANCES IN ENVIRONMENTAL RESEARCH-AN INTERNATIONAL JOURNAL
+AB  - To date, there is no central wastewater (WW) treatment plant in Erbil city, Kurdistan region, Iraq. Therefore, raw WW disposes to the environment and sometimes it used directly for irrigation in some areas of Erbil city. Disposal of the untreated WW to the natural environment and using for irrigation it causes problems for the people and the environment. The aims of the current work were to study the characteristics, design of primary and different secondary treatment units and reusing of produced WW. Raw WW samples from Ashty city-Erbil city were collected and analyzed for twenty three quality parameters such as Total Suspended Solids (TSS), total dissolved solids, total volatile and non-volatile solids, total acidity, total alkalinity, total hardness, five-day Biochemical Oxygen Demand (BOD5), Chemical Oxygen Demand (COD), biodegradability ratio (BOD5/COD), turbidity, etc. Results revealed that some parameters such as BOD5 and TSS were exceeded the standards for disposal of WW. Design and calculations for primary and secondary treatment (biological treatment) processes were presented. Primary treatment units such as screening, grit chamber, and flow equalization tank were designed and detailed calculation were illustrated. While, Conventional Activated Sludge (CAS), Sequencing Batch Reactor (SBR) and Moving Bed Biofilm Reactors (MBBR) were applied for the biological treatment of WW. Results revealed that MBBR was the best and economic technique for the biological treatment of WW. Treated WW is suitable for reusing and there is no restriction on use for irrigation of green areas inside Ashty city campus.
+SN  - 2234-1722
+SN  - 2234-1730
+DA  - DEC
+PY  - 2020
+VL  - 9
+IS  - 4
+SP  - 233
+EP  - 249
+DO  - 10.12989/aer.2020.9.4.233
+AN  - WOS:000743522300001
+ER  -
+
+TY  - JOUR
+AU  - Ababakr, FA
+AU  - Ahmed, KO
+AU  - Amini, A
+AU  - Moghadam, MK
+AU  - Goekcekus, H
+TI  - Spatio-temporal variations of groundwater quality index using geostatistical methods and GIS
+T2  - APPLIED WATER SCIENCE
+AB  - A groundwater quality map serves as a deterrent mechanism that provides insight into likely environmental health predicaments. The objective of this study was to create map and evaluate the quality and changes in groundwater during the study period in Erbil, Iraq. Based on the 13 groundwater parameters, the water quality index (WQI) was calculated for 61 wells from 2015 to 2017 for wet and dry seasons. To generate WQI maps, two geostatistical analyst tools in Geographical Information Systems, including Kriging and Inverse Distance Weighted (IDW) were used. For determining the most suitable method, statistical indices were applied to the obtained data. The results showed that the Kriging method increases the prediction accuracy compared to the IDW method. The water quality in 2017 was decreased compared to the previous years and the WQI was increased from 1.64% to 11.47%. Untreated domestic and industrial wastewater causes groundwater pollution which was the main reason for the decrease in the water quality of Erbil city.
+SN  - 2190-5487
+SN  - 2190-5495
+DA  - OCT
+PY  - 2023
+VL  - 13
+IS  - 10
+C7  - 206
+DO  - 10.1007/s13201-023-02010-4
+AN  - WOS:001071695000001
+ER  -
+

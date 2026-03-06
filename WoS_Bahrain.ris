@@ -1,0 +1,74 @@
+﻿TY  - JOUR
+AU  - Qambar, AS
+AU  - Al Khalidy, MM
+TI  - Prediction of municipal wastewater biochemical oxygen demand using machine learning techniques: A sustainable approach
+T2  - PROCESS SAFETY AND ENVIRONMENTAL PROTECTION
+AB  - This paper proposes an integrated framework of remote sensing and machine-learning techniques to predict municipal wastewater influent biochemical oxygen demand (BOD5) in wastewater treatment plants (WWTPs). The study compares the performance of several supervised machine-learning algorithms, specifically decision tree, random forest, adaptive boosting, gradient boost, and extreme gradient boosting algorithms, against the wastewater received by two WWTPs in South Kingdom of Bahrain. The gradient boost algorithm model obtained the best results, scoring 1.00 coefficient of determination (R-2) and 0.08 mean absolute error (MAE) against Askar WWTP dataset. In addition, the developed model showed its applicability and robustness against Al Dur WWTP dataset scoring 0.95 R-2 and 3.93 MAE. This study showed that empirically, using a manual sampling method to obtain developed model input feature readings, the duration of the results can be accelerated by 40 times compared to traditional laboratory procedures. As a result, the duration was reduced from five days to only three hours. On the contrary, using real-time sensors to obtain developed model input readings, BOD5 can be predicted in real-time. The proposed approach mitigates environmental risks and ensures an effective treatment process that meets the effluent quality parameters.
+SN  - 0957-5820
+SN  - 1744-3598
+DA  - DEC
+PY  - 2022
+VL  - 168
+SP  - 833
+EP  - 845
+DO  - 10.1016/j.psep.2022.10.033
+C6  - OCT 2022
+AN  - WOS:000914138500005
+ER  -
+
+TY  - JOUR
+AU  - Al Mutawa, S
+AU  - Al Jazeeri, S
+AU  - Kamil, M
+AU  - Zubari, W
+AU  - El-Sadek, A
+TI  - Development of benchmarking system for the wastewater sector in the Kingdom of Bahrain
+T2  - DESALINATION AND WATER TREATMENT
+CP  - WSTA 13th Gulf Water Conference - Water in the GCC - Challenges and Innovative Solutions
+AB  - International benchmarking procedures are useful and effective tools to assess the performance of wastewater services. Wastewater treatment plants (WWTPs) are large resource consumers and are perceived as a promising effort to detain the global resources crisis through sustainable action. The economics of wastewater management and treatment is the subject of growing interest to protect the environment from the adverse effects. According to international water bodies, the challenges facing the governments are rapid population growth, worsening of the climate, severity of freshwater scarcity, rising costs, aging infrastructure, increasingly stringent regulatory requirements, and a rapidly changing workforce, varying influent due to storm water, etc. are global challenges. In this study, wastewater collection, treatment and discharge related to Tubli sewage treatment plant at Tubli Water Pollution Control Center were analyzed with the aim of developing key performance indicators, which are used for benchmarking purposes. This analysis helps improving the understanding of how individual scores of efficiency and operating variables are related. The study describes the development of a benchmark for the evaluation of control strategies in WWTPs. This study is intended to be useful to decision-makers in the wastewater treatment sector. The benchmarking methodology and empirical application developed by performance indicators (PIs) for wastewater services published by International Water Association (IWA) is used for improving the management of WWTPs and contribute to save operational costs. The study assessed the benchmarking of the wastewater services in the Kingdom of Bahrain. Performance assessment and benchmarking have developed as key aspects of WWTP management. Benchmarking is a data-driven process, and can only be successful if careful consideration is given to data availability and accuracy. Four teams have contributed to the development of the benchmark and have obtained results. The only data readily available and accurate are supplied for regulatory purposes. There are 184 PIs detailed by IWA. In the study 25 PIs were analyzed for the year 2017 where the data are readily available. The results indicated that, without sufficient data, assessing the accuracy of the data and identifying comparable WWTPs, the PIs analysis becomes increasingly complex. Improved data management practices can be achieved through WWTP benchmarking. Enabling the successful benchmarking in the present-day can (i) accelerate the improvement of data collection practices, (ii) improve WWTP management practices and (iii) lead the way to the inclusion of more advanced benchmarking applications in the years to come, when data availability and accuracy issues are corrected. Optimizing the investments and developing regional experiences are key factors to promote the scientific research.
+SN  - 1944-3994
+SN  - 1944-3986
+DA  - FEB
+PY  - 2020
+VL  - 176
+SP  - 345
+EP  - 354
+DO  - 10.5004/dwt.2020.25543
+AN  - WOS:000544992300055
+ER  -
+
+TY  - JOUR
+AU  - Jassim, MS
+AU  - Hammad, S
+AU  - Coskuner, G
+TI  - AI-Driven Optimization Models for Prediction of Effluent Quality Parameters in a Wastewater Treatment Plant
+T2  - PROCESS INTEGRATION AND OPTIMIZATION FOR SUSTAINABILITY
+AB  - The dynamics of sewage treatment plants are characterized by complex, nonlinear processes that pose substantial challenges in modeling and controlling effluent quality to meet stringent water discharge standards and sustainability targets. This study develops and evaluates three supervised machine learning (ML) models-multilayer perceptrons (MLPs), support vector regression (SVR), and random forests (RF)-for predicting key nitrification-related nitrogen compounds: ammonium nitrogen (NH4-N), nitrite nitrogen (NO2-N), total Kjeldahl nitrogen (TKN), and total nitrogen (TN). A total of 1729 daily operational records from Muharraq Sewage Treatment Plant (STP) in Bahrain (2018-2022) were utilized to train and validate the models using tenfold cross-validation. Results of the overall data show that the RF model consistently outperforms across all nitrogen species as it achieves lower mean absolute error, root-mean-square error values, and superior R2 compared to both MLP and SVR. Notably, RF models deliver best results for NH4-N, NO2-N, TKN, and TN, achieving MAE values of 0.1631, 0.0398, 0.1936, and 0.2109, respectively, with corresponding R2 values of 0.86, 0.93, 0.89, and 0.92. Models were optimized using iterative hyperparameter tuning, and validation was performed across all folds to promote robustness and minimize bias. Gradient boosting machine (GBM) analysis ranked steady state design temperature (SSDT) as the most influential input feature for NH4-N and TN, whereas influent flowrate (IF) has the highest importance for TKN and NO2-N. The models offer plant operators data-driven insights for controlling effluent and limiting the need for laboratory testing, particularly in arid regions where nitrification kinetics is sensitive to temperature.
+SN  - 2509-4238
+SN  - 2509-4246
+DA  - 2025 SEP 13
+PY  - 2025
+DO  - 10.1007/s41660-025-00576-x
+C6  - SEP 2025
+AN  - WOS:001570172200001
+ER  -
+
+TY  - JOUR
+AU  - Janahi, EM
+AU  - Mustafa, S
+AU  - Parkar, SED
+AU  - Naser, HA
+AU  - Eisa, ZM
+TI  - Detection of Enteric Viruses and Bacterial Indicators in a Sewage Treatment Center and Shallow Water Bay
+T2  - INTERNATIONAL JOURNAL OF ENVIRONMENTAL RESEARCH AND PUBLIC HEALTH
+AB  - The incidence of enteric viruses in treated wastewater and their potential release into the environment or use for agriculture are very critical matters in public health. In our study, PCR (polymerase chain reaction) analysis of enteric viruses was performed on 59 samples of influents and effluents collected from Tubli wastewater treatment plant (Water Pollution Control Center (WPCC)) and Tubli Bay, where the effluents were discharged, in Kingdom of Bahrain during two sampling periods. Four clinically essential waterborne enteric viruses were examined: enterovirus (EV), hepatitis A virus (HAV), astroviruses (AV), and rotaviruses (RV) and compared to standard bacterial and bacteriophages indicators of fecal pollution. Detection rates of EV, AV, HAV, and RV in the influent samples were 100%, 75%, 12.5%, and 12.5%, respectively, while 50% of the effluent samples from Tubli WPCC contained only EV RNA. None of the tested enteric viruses could be detected in any of the samples collected directly from Tubli Bay. Effluent samples from Tubli plant did not show significant seasonal differences. Since detection of enteric viruses genome does not necessarily indicate infectivity, the infectivity of these viruses was evaluated through isolation and growth of indictor bacteria and bacteriophages. High concentration of fecal bacteriological indicators was detected in all effluents samples (100%): 3.20 x 10(3) cfu/mL for E. coli, 1.32 x 10(3) cfu/mL for Salmonella spp., and 1.92 x 10(3) cfu/mL for Shigella spp. E. coli and Salmonella specific bacteriophages were also detected in the effluent samples in high titers. The combined results of PCR and bacterial enumeration point to a probable public health risk via the use of these wastewaters in agriculture or their discharge into the sea. Continuous surveillance of viral and bacterial prevalence and their resistance to sewage disinfection procedures could contribute to a better control of risks associated with the recycling of effluent wastewater and its release into the environment.
+SN  - 1660-4601
+DA  - SEP
+PY  - 2020
+VL  - 17
+IS  - 18
+C7  - 6483
+DO  - 10.3390/ijerph17186483
+AN  - WOS:000581276800001
+ER  -
+

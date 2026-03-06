@@ -1,0 +1,270 @@
+TY  - JOUR
+AU  - Malik, S.S.
+AU  - Sadaiappan, B.
+AU  - Aly Hassan, A.A.
+AU  - Shah, I.
+AU  - Elangovan, S.
+AU  - Mundra, S.
+TI  - Environmental Footprint of Antibiotics: A Multi-Source Investigation of Wastewater Systems in UAE
+PY  - 2025
+T2  - Antibiotics
+VL  - 14
+IS  - 11
+C7  - 1105
+DO  - 10.3390/antibiotics14111105
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105022905727&doi=10.3390%2Fantibiotics14111105&partnerID=40&md5=f7f0836a82b3b5412fe30d622a020b2c
+AB  - Background/Objectives: Antibiotic resistance is a growing global health threat, requiring comprehensive investigations into the occurrence, distribution, and diversity of antibiotics across environmental systems. This study aimed to examine the distribution and prevalence of commonly used antibiotics in various wastewater sources across the United Arab Emirates (UAE), providing insights into potential environmental reservoirs contributing to antimicrobial resistance dissemination. Methods: Wastewater samples were collected from the outlets of three hospitals, three residential communities, and the influent and return activated sludge of two wastewater treatment plants. Samples were prepared using solid-phase extraction (SPE) and analyzed via liquid chromatography–mass spectrometry (LC–MS/MS) to quantify antibiotic concentrations and compare their distribution among sources. Results: Significant variations were observed in antibiotic concentrations across the different wastewater sources. Ciprofloxacin concentrations were highest in hospital wastewater, reaching up to 247.9 ng/mL, while cefuroxime and vancomycin ranged between 0.2 and 10.9 ng/mL across samples. Clindamycin was notably prevalent in wastewater treatment plant samples (up to 10.9 ng/mL), whereas vancomycin and cefuroxime were dominant in residential community samples, reflecting diverse antibiotic usage patterns and persistence in treatment systems. Conclusions: The findings reveal substantial antibiotic contamination in United Arab Emirates wastewater systems, underscoring the need for ongoing surveillance and regulatory measures. Continuous monitoring, coupled with effective wastewater treatment and antibiotic stewardship strategies, is critical to mitigating the environmental spread of antimicrobial resistance and safeguarding public and environmental health. © 2025 by the authors.
+KW  - antibiotics
+KW  - hospital
+KW  - LC-MS/MS
+KW  - residential community
+KW  - SPE
+KW  - wastewater
+KW  - amoxicillin
+KW  - antibiotic agent
+KW  - azithromycin
+KW  - cefuroxime
+KW  - ciprofloxacin
+KW  - clarithromycin
+KW  - clindamycin
+KW  - doxycycline hyclate
+KW  - penicillin V
+KW  - sulfamethoxazole
+KW  - trimethoprim
+KW  - vancomycin
+KW  - antibiotic resistance
+KW  - Article
+KW  - community wastewater
+KW  - electrospray
+KW  - environmental footprint
+KW  - limit of detection
+KW  - limit of quantitation
+KW  - liquid chromatography-mass spectrometry
+KW  - multiple reaction monitoring
+KW  - nonhuman
+KW  - parallel reaction monitoring
+KW  - solid phase extraction
+KW  - United Arab Emirates
+KW  - waste water treatment plant
+KW  - wastewater
+KW  - wastewater infrastructure
+KW  - wastewater system
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 0
+ER  -
+
+TY  - JOUR
+AU  - Sherief, M.
+AU  - Aly Hassan, A.A.
+TI  - The Impact of Wastewater Quality and Flow Characteristics on H2S Emissions Generation: Statistical Correlations and an Artificial Neural Network Model
+PY  - 2022
+T2  - Water (Switzerland)
+VL  - 14
+IS  - 5
+C7  - 791
+DO  - 10.3390/w14050791
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85125785369&doi=10.3390%2Fw14050791&partnerID=40&md5=a5e36b69333572f0e7c026715b98fb11
+AB  - Hydrogen sulfide (H2S) is a naturally occurring, highly toxic gas that is formed from the decomposition of sulfur compounds. H2S is a common source of concrete and metal corrosion that results in huge economic losses in wastewater collection and treatment plants. Hence, it is necessary analyze H2S generation and emission. H2S concentrations were measured at the Al‐Saad wastewater treatment plant in United Arab Emirates. Wastewater samples were collected, and water quality parameters were characterized in the laboratory. Simultaneously, flow characteristics, humidity, headspace airflow, and temperature were measured onsite. A neural network model to predict H2S emissions was formulated using significant parameters. It was observed that flowrate, velocity, sulfate, and total sulfur had a similar cyclic pattern throughout the sampling events. The temperature, humidity, total sulfur, and depth of wastewater were identified as the most important parameters influencing H2S emissions through correlation analysis. The neural model validation and testing had an R value of 0.9. The training had an R value of 0.8. The model provided an accuracy of 80% for the prediction of H2S concentration in wastewater treatment plants. The accuracy can be improved by increasing data. The model is limited to its applicability in the prediction of H2S emissions under conditions similar to the inlet of a wastewater treatment plant. © 2022 by the authors. Licensee MDPI, Basel, Switzerland.
+KW  - Concrete corrosion
+KW  - Hydrogen sulfide
+KW  - Neural network model
+KW  - Statistical analysis
+KW  - Toxicity
+KW  - Wastewater
+KW  - Concretes
+KW  - Corrosion
+KW  - Forecasting
+KW  - Losses
+KW  - Neural networks
+KW  - Quality control
+KW  - Reclamation
+KW  - Sewage pumping plants
+KW  - Sulfur determination
+KW  - Toxicity
+KW  - Wastewater treatment
+KW  - Water quality
+KW  - Water treatment plants
+KW  - Concrete corrosion
+KW  - Emissions generations
+KW  - Flow characteristic
+KW  - Neural network model
+KW  - Quality characteristic
+KW  - R value
+KW  - Total Sulphur
+KW  - Waste water treatment plants
+KW  - Wastewater flow
+KW  - Wastewater quality
+KW  - Hydrogen sulfide
+KW  - artificial nest
+KW  - artificial neural network
+KW  - concrete
+KW  - correlation
+KW  - decomposition
+KW  - model validation
+KW  - statistical analysis
+KW  - wastewater treatment plant
+KW  - water quality
+KW  - United Arab Emirates
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 15
+ER  -
+
+TY  - JOUR
+AU  - Hasan, S.W.
+AU  - Ibrahim, Y.
+AU  - Daou, M.
+AU  - Kannout, H.
+AU  - Jan, N.
+AU  - Lopes, A.
+AU  - Alsafar, H.
+AU  - Yousef, A.F.
+TI  - Detection and quantification of SARS-CoV-2 RNA in wastewater and treated effluents: Surveillance of COVID-19 epidemic in the United Arab Emirates
+PY  - 2021
+T2  - Science of the Total Environment
+VL  - 764
+C7  - 142929
+DO  - 10.1016/j.scitotenv.2020.142929
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85094822027&doi=10.1016%2Fj.scitotenv.2020.142929&partnerID=40&md5=53278382fe6e1fdecb5e3fb2723ff4c8
+AB  - Testing SARS-CoV-2 viral loads in wastewater has recently emerged as a method of tracking the prevalence of the virus and an early-warning tool for predicting outbreaks in the future. This study reports SARS-CoV-2 viral load in wastewater influents and treated effluents of 11 wastewater treatment plants (WWTPs), as well as untreated wastewater from 38 various locations, in the United Arab Emirates (UAE) in May and June 2020. Composite samples collected over twenty-four hours were thermally deactivated for safety, followed by viral concentration using ultrafiltration, RNA extraction using commercially available kits, and viral quantification using RT-qPCR. Furthermore, estimates of the prevalence of SARS-CoV-2 infection in different regions were simulated using Monte Carlo. Results showed that the viral load in wastewater influents from these WWTPs ranged from 7.50E+02 to over 3.40E+04 viral gene copies/L with some plants having no detectable viral RNA by RT-qPCR. The virus was also detected in 85% of untreated wastewater samples taken from different locations across the country, with viral loads in positive samples ranging between 2.86E+02 and over 2.90E+04 gene copies/L. It was also observed that the precautionary measures implemented by the UAE government correlated with a drop in the measured viral load in wastewater samples, which were in line with the reduction of COVID-19 cases reported in the population. Importantly, none of the 11 WWTPs' effluents tested positive during the entire sampling period, indicating that the treatment technologies used in the UAE are efficient in degrading SARS-CoV-2, and confirming the safety of treated re-used water in the country. SARS-CoV-2 wastewater testing has the potential to aid in monitoring or predicting an outbreak location and can shed light on the extent viral spread at the community level. © 2020 Elsevier B.V.
+KW  - Detection
+KW  - Quantification
+KW  - SARS-CoV-2
+KW  - Surveillance
+KW  - UAE
+KW  - Wastewater
+KW  - Diseases
+KW  - Genes
+KW  - Location
+KW  - Polymerase chain reaction
+KW  - RNA
+KW  - Sewage treatment plants
+KW  - Viruses
+KW  - Wastewater treatment
+KW  - Water treatment
+KW  - Detection and quantifications
+KW  - Precautionary measures
+KW  - Treatment technologies
+KW  - United Arab Emirates
+KW  - Untreated wastewater
+KW  - Viral concentration
+KW  - Wastewater samples
+KW  - Wastewater treatment plants
+KW  - Effluents
+KW  - virus RNA
+KW  - COVID-19
+KW  - detection method
+KW  - effluent
+KW  - epidemic
+KW  - quantitative analysis
+KW  - wastewater
+KW  - Article
+KW  - chemical composition
+KW  - concentration (parameter)
+KW  - controlled study
+KW  - coronavirus disease 2019
+KW  - disease surveillance
+KW  - environmental monitoring
+KW  - gene dosage
+KW  - Monte Carlo method
+KW  - nonhuman
+KW  - population structure
+KW  - prediction
+KW  - prevalence
+KW  - priority journal
+KW  - real time polymerase chain reaction
+KW  - risk assessment
+KW  - RNA extraction
+KW  - Severe acute respiratory syndrome coronavirus 2
+KW  - sewer
+KW  - ultrafiltration
+KW  - virus detection
+KW  - virus load
+KW  - virus transmission
+KW  - waste water recycling
+KW  - waste water treatment plant
+KW  - epidemiology
+KW  - human
+KW  - SARS coronavirus
+KW  - Epidemics
+KW  - Humans
+KW  - RNA, Viral
+KW  - SARS-CoV-2
+KW  - Waste Water
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 139
+ER  -
+
+TY  - JOUR
+AU  - Giwa, A.
+AU  - Hasan, S.W.
+TI  - Theoretical investigation of the influence of operating conditions on the treatment performance of an electrically-induced membrane bioreactor
+PY  - 2015
+T2  - Journal of Water Process Engineering
+VL  - 6
+SP  - 72
+EP  - 82
+DO  - 10.1016/j.jwpe.2015.03.004
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-84925443900&doi=10.1016%2Fj.jwpe.2015.03.004&partnerID=40&md5=053a088d62e390df3521c930e8bb191a
+AB  - This study aimed at investigating the impact of operating conditions on the treatment performance of an alternative method of wastewater treatment. The investigations were carried out in a hybrid reactor which combined simultaneous biodegradation of organic pollutants through microorganisms, membrane filtration through a submerged microfiltration (MF) membrane, and electrocoagulation process via application of electric field intermittently supplied. The theoretical investigations included mathematical modelling to determine the impact of the variations of process parameters such as current density (CD), hydraulic retention time (HRT), sludge retention time (SRT) and pore diameter of anode (dp) on the mixed liquor volatile suspended solids (MLVSS), and the removal of chemical oxygen demand (COD), total nitrogen (TN), total phosphorus (TP), iron (Fe), nickel (Ni), and chromium (Cr) from raw municipal wastewater directly supplied from the main sewer (without pre or primary treatment) at Masdar City, Abu Dhabi, United Arab Emirates. CD was varied between 5 and 20A/m2 with a step size of 10A/m2; HRT was varied by changing the influent flow rate between 20 and 50L/d with a step size of 10L/d; SRT was changed from 5 to 20d using a step size of 5d; and dp was changed from 0.2 to 0.5cm. It was observed from the theoretical results obtained that the removal of COD, TN, and TP from the wastewater was favored in the hybrid unit by increasing the CD or HRT and decreasing the porosity of anode. © 2015 Elsevier Ltd.
+KW  - Electrocoagulation
+KW  - Membrane bioreactor
+KW  - Operating conditions
+KW  - Treatment performance
+KW  - Wastewater
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 33
+ER  -
+
+TY  - JOUR
+AU  - Alnaizy, R.
+AU  - Aidan, A.
+AU  - Luo, H.
+TI  - Performance assessment of a pilot-size vacuum rotation membrane bioreactor treating urban wastewater
+PY  - 2011
+T2  - Applied Water Science
+VL  - 1
+IS  - 3-4
+SP  - 103
+EP  - 110
+DO  - 10.1007/s13201-011-0013-2
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85010260792&doi=10.1007%2Fs13201-011-0013-2&partnerID=40&md5=e579c26e52d9e48fc7eee70ed4cf6c34
+AB  - This study investigated the suitability and performance of a pilot-scale membrane bioreactor (MBR). Huber vacuum rotation membrane (VRM 20/36) bioreactor was installed at the Sharjah sewage treatment plant (STP) in the United Arab Emirate for 12 months. The submerged membranes were flat sheets with a pore size of 0. 038 μm. The VRM bioreactor provided a final effluent of very high quality. The average reduction on parameters such as COD was from 620 to 3 mg/l, BOD from 239 to 3 mg/l, Ammonia from 37 to 2 mg/l, turbidity from 225NTU to less than 3NTU, and total suspended solids from 304 mg/l to virtually no suspended solids. The rotating mechanism of the membrane panels permitted the entire membrane surface to receive the same intensive degree of air scouring, which lead to a longer duration. The MBR process holds a promising future because of its smaller footprints in contrast to conventional systems, superior effluent quality, and high loading rate capacity. © 2011 The Author(s).
+KW  - Biological
+KW  - Bioreactor
+KW  - Membrane
+KW  - Wastewater
+KW  - Bioconversion
+KW  - Biological water treatment
+KW  - Effluents
+KW  - Membranes
+KW  - Pore size
+KW  - Wastewater treatment
+KW  - Water quality
+KW  - Biological
+KW  - Final effluents
+KW  - Flat sheets
+KW  - Performance
+KW  - Performance assessment
+KW  - Pilot-scale membranes
+KW  - Sewage-treatment plants
+KW  - Submerged membrane
+KW  - United Arab Emirates
+KW  - Urban wastewater
+KW  - Bioreactors
+KW  - biochemical oxygen demand
+KW  - bioreactor
+KW  - membrane
+KW  - urban area
+KW  - waste treatment
+KW  - wastewater
+KW  - water treatment
+KW  - Sharjah [United Arab Emirates]
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 8
+ER  -
+

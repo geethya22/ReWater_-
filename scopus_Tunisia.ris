@@ -1,0 +1,473 @@
+TY  - JOUR
+AU  - Sabbahi, S.
+AU  - Rouissi, A.
+AU  - Askri, H.
+AU  - Ben Ayed, L.
+AU  - Karanis, P.
+TI  - From wastewater treatment plants to Oued Souhil agricultural experimentation unit: A study of treated wastewater quality reused for irrigation, Tunisia
+PY  - 2026
+T2  - Desalination and Water Treatment
+VL  - 325
+C7  - 101624
+DO  - 10.1016/j.dwt.2025.101624
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105026470479&doi=10.1016%2Fj.dwt.2025.101624&partnerID=40&md5=0e732489284f1e9f4e82829f31c30cb8
+AB  - This study evaluated the spatiotemporal variations in the physicochemical, bacteriological, and parasitological quality of treated wastewater (TWW) from the wastewater treatment plants (WWTPs) to the agricultural experimentation unit (AEU) of Oued Souhil, Tunisia. TWW samples were collected from nine sites, including the outlets of the WWTPs, pumping tanks (SP3,SP4), the regulation, storage and settling basins, the effluent used for irrigation after filtration and before injection into the drippers. The quality parameters for final effluent TWW ranged as follows: pH (6.94–9.64), EC (2.14–3.47 mS/cm), TSS (20.0–60.0 mg/L), BOD<inf>5</inf> (10.0–69.0 mg O<inf>2</inf>/L), COD (63.0–440.0 mg O<inf>2</inf>/L), and thermotolerant coliforms (0.3–3 × 103 MPN/100 mL). Results revealed that 54.5 % of COD, 80 % of BOD₅, 37.5 % of TSS, and 45 % of EC and pH values exceeded national and international TWW reuse standards. While Ascaris spp., Trichuris spp., and Ancylostomidés were absent, the presence of Taeniid eggs and protozoan cysts indicated potential sanitary risks. TWW quality varied along with the distribution network, reflecting intermittent inefficiencies in system performance and management. These findings underscore the need for continuous monitoring and optimization to ensure the safe agricultural reuse of TWW in downstream areas. © © 2025. Published by Elsevier Inc.
+KW  - Irrigation water quality
+KW  - Oued Souhil case study
+KW  - Spatiotemporal variation
+KW  - Tunisia
+KW  - Water quality monitoring
+KW  - Waterborne pathogens
+KW  - effluent
+KW  - pathogen
+KW  - spatial variation
+KW  - temporal variation
+KW  - wastewater treatment plant
+KW  - water quality
+KW  - Tunisia
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 0
+ER  -
+
+TY  - JOUR
+AU  - Fezzani, B.
+TI  - Modeling and simulation of the beja wastewater treatment plant using the IWA-ASM1 model in hydromantis GPS-X
+PY  - 2026
+T2  - Euro-Mediterranean Journal for Environmental Integration
+VL  - 11
+IS  - 1
+C7  - 37
+DO  - 10.1007/s41207-025-01002-x
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105024700972&doi=10.1007%2Fs41207-025-01002-x&partnerID=40&md5=7371d72af78b76aced468d7fc149f07f
+AB  - The Activated Sludge Model No. 1 (ASM1) is a widely adopted structured model used to simulate the dynamic behavior of aerobic biological processes in wastewater treatment systems. It provides a robust framework for the optimization of existing facilities and the design of new treatment infrastructure. In this study, a modified ASM1 model, implemented in GPS-X 8.1 software, was applied to the Beja wastewater treatment plant (WWTP) in Tunisia, which receives a mixed influent composed of domestic sewage and high-strength industrial effluent from a baker’s yeast factory. Model calibration was carried out using daily operational data, including total chemical oxygen demand (TCOD), total suspended solids (TSS), and total biochemical oxygen demand (TBOD₅). A comprehensive sensitivity analysis and automated optimization procedure were conducted to identify the most influential parameters and determine their optimal values. Key stoichiometric and kinetic parameters—including the maximum specific growth rate (µH), decay rate (b<inf>H</inf>), half-saturation constant (K<inf>SH</inf>), and biomass yield coefficient (Y<inf>H</inf>)—were calibrated, resulting in the following optimized values: Y<inf>H</inf> = 0.46 gCOD/gDCO, µ<inf>H</inf> = 7.1 d⁻1, K<inf>SH</inf> = 83.89 mg/L, and b<inf>H</inf> = 0.34 d⁻1. The simulation results demonstrated the model’s ability to accurately reproduce plant performance under varying influent conditions. Notably, the model successfully captured the impact of industrial shock loads (COD concentrations ranging from 20 to 80 g/L) on treatment performance. Model validation showed strong agreement between measured and simulated effluent values for TCOD and TBOD₅, with root mean square error (RMSE) values of 10% and 15%, respectively, over a one-year period. However, TSS predictions were slightly less accurate, yielding an RMSE of approximately 25%. These results confirm the reliability and practical relevance of the ASM1 model as a decision-support tool for the management of WWTPs subjected to complex and variable influents. Its successful application to the Beja plant underscores its potential to enhance treatment efficiency, anticipate performance disturbances, and support sustainable plant operation under challenging industrial discharge conditions. © Springer Nature Switzerland AG 2025.
+KW  - Activated sludge
+KW  - Baker’s yeast effluent
+KW  - GPS-X software
+KW  - IWA-ASM1
+KW  - Mathematical modelling
+KW  - Process optimization
+KW  - Simulation
+KW  - TBOD5
+KW  - TCOD
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 0
+ER  -
+
+TY  - JOUR
+AU  - Moslah, B.
+AU  - Smaoui, O.
+AU  - Néfau, T.
+AU  - Nouioui, M.A.
+AU  - Amira, D.
+AU  - Ksibi, M.
+AU  - Hédhili, A.
+TI  - Innovative approaches to monitor illicit drug use and novel psychoactive substances in Tunisia using wastewater-based epidemiology
+PY  - 2025
+T2  - Toxicologie Analytique et Clinique
+VL  - 37
+IS  - 3
+SP  - 361
+EP  - 375
+DO  - 10.1016/j.toxac.2025.02.001
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-86000179549&doi=10.1016%2Fj.toxac.2025.02.001&partnerID=40&md5=3d875bd52bd448340716d1274ffc2a6b
+AB  - Numerous studies have confirmed the presence of organic compounds in wastewater, including residues of drugs of abuse and novel psychoactive substances at trace concentrations. This research investigated the presence of these emerging micropollutants in influent wastewaters from five Tunisian Wastewater Treatment Plants. Composite samples of influent wastewater (collected over 24 hours) were gathered continuously for 7 days in November 2021. A well-optimized multi-residue liquid chromatography tandem mass spectrometry method was employed to identify and quantify 11 drug of abuse compounds or their metabolites. Among the sewage plants studied, cannabis and ecstasy were the most frequently detected substances. In this study, a novel wastewater-based epidemiology approach was introduced to estimate illicit drug usage, enabling the calculation and assessment of collective illicit drug consumption at a community level. The average cannabis consumption in the examined cities ranged from 1.6 to 31.93 g/day/1000 inhabitants. Ecstasy consumption ranged from 0.1 to 7.26 g/day/1000 inhabitants. Furthermore, a qualitative study on novel psychoactive substances was carried out, assessing 32 different substances in wastewater samples. Out of these 32 substances tested at all sampling sites, 16 were tentatively identified. These identified novel psychoactive substances represented a broad spectrum of categories, including synthetic opioids, synthetic cathinones, amphetamine derivatives, and synthetic cannabinoids. © 2025 Société Française de Toxicologie Analytique
+KW  - Illicit drugs
+KW  - Inhabitants
+KW  - Liquid chromatography-tandem mass spectrometry
+KW  - Metabolites
+KW  - New psychoactive substances
+KW  - Sewage epidemiology
+KW  - Urban wastewater
+KW  - amphetamine
+KW  - buprenorphine
+KW  - cannabis
+KW  - chemical compound
+KW  - cocaine
+KW  - codeine
+KW  - hydrochloric acid
+KW  - ketamine
+KW  - methamphetamine
+KW  - midomafetamine
+KW  - morphine
+KW  - morphine 6 acetate
+KW  - psychoactive substance
+KW  - unclassified drug
+KW  - analytical methodology
+KW  - Article
+KW  - drug use
+KW  - liquid chromatography-mass spectrometry
+KW  - methodology
+KW  - monitor illicit drug use
+KW  - multiple reaction monitoring
+KW  - solid phase extraction
+KW  - Tunisia
+KW  - ultra performance liquid chromatography
+KW  - waste water treatment plant
+KW  - wastewater-based epidemiology
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 2
+ER  -
+
+TY  - JOUR
+AU  - Souaf, B.
+AU  - Toumi, D.
+AU  - Hassen, W.
+AU  - Msahli, M.
+AU  - Boudjelida, H.
+AU  - Ouzari, H.I.
+AU  - Hassani, R.
+AU  - Ben Mansour, H.B.
+TI  - Dissemination of antibiotics and antibiotic-resistant bacteria from hospital wastewater into wastewater treatment plant and adjacent sea in Mahdia, Tunisia
+PY  - 2025
+T2  - Environmental Sustainability
+VL  - 8
+IS  - 3
+SP  - 549
+EP  - 567
+DO  - 10.1007/s42398-025-00376-6
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105028874292&doi=10.1007%2Fs42398-025-00376-6&partnerID=40&md5=8ceb6631f4a961f8af26ef014b0a5898
+AB  - Antibiotic contamination in aquatic environments, particularly from hospital sources, contributes to the spread of antimicrobial resistance. This study investigates the occurrence of antibiotics and the emergence of resistant bacterial strains in hospital wastewater (HWW), wastewater treatment plant (WWTP) influent (WWI) and effluent (WWE) and seawater (SW). A total of six antibiotics were detected: amoxicillin, cefotaxime, ciprofloxacin, doxycycline, oxytetracycline, and sulfamethoxazole. The highest concentration was observed for amoxicillin in HWW (739.1 ng/L). Water samples were processed using an enrichment culture technique on tryptic soy agar supplemented with the detected antibiotics. In total, 111 resistant bacterial strains were isolated across all samples (HWW: n = 44, WWI: n = 35, WWE: n = 22, SW = 10), with amoxicillin and doxycycline yielding the highest number of isolates (n = 20 each). Molecular characterization revealed 29 different haplotypes. Partial 16S ribosomal DNA sequencing revealed Proteobacteria (93.7%) as the dominant phylum, followed by Firmicutes (3.6%), and Bacteroidetes (2.7%). The analysis revealed 16 different genera including Pseudomonas (n = 22), followed by Klebsiella (n = 15), Citrobacter (n = 12), and Proteus (n = 10). The findings highlight that wastewater environments (HWW and municipal WWTP) serve as potential sources and pathways of antibiotic-resistant bacteria dissemination into the natural environments. © The Author(s) under exclusive licence to Society for Environmental Sustainability 2025.
+KW  - Antibiotic-resistant bacteria
+KW  - Antibiotics
+KW  - Hospital wastewater
+KW  - Marine contamination
+KW  - Multidrug resistance
+KW  - Wastewater treatment plant
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 0
+ER  -
+
+TY  - JOUR
+AU  - Souaf, B.
+AU  - Methneni, N.
+AU  - Toumi, D.
+AU  - Albergamo, A.
+AU  - Beltifa, A.
+AU  - Lo Turco, V.L.
+AU  - Hassani, R.
+AU  - Fathallah, S.
+AU  - Ben Mansour, H.B.
+AU  - Di Bella, G.
+TI  - Persistent organic pollutants in abiotic and biotic matrices from an anthropized area: investigation of their occurrence and associated health risks
+PY  - 2025
+T2  - Marine Pollution Bulletin
+VL  - 218
+C7  - 118071
+DO  - 10.1016/j.marpolbul.2025.118071
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105006678714&doi=10.1016%2Fj.marpolbul.2025.118071&partnerID=40&md5=161f411cfd324088e86992e233273fb5
+AB  - Thirty-four persistent organic pollutants (POPs), including polychlorinated biphenyls (PCBs), polycyclic aromatic hydrocarbons (PAHs), and pesticides, were comprehensively analyzed using GC–MS/MS across 260 samples. The chromatographic analysis included hospital wastewater, effluent and influent from a wastewater treatment plant, coastal seawater, sediments, and marine biota, specifically seagrass (Posidonia oceanica) and mussels (Mytilus galloprovincialis) from the Mahdia region, Tunisia. Most target POPs were detected in all matrices. Total PCBs, PAHs, and pesticides were found at higher levels than in previous studies, with concentrations ranging from 0.073 to 480.660 mg/L in water samples and from 0.089 to 129.120 mg/kg in sediment and biota samples. The most abundant organic compounds were the pesticides alachlor and omethoate. The detected values in mussel samples indicate no immediate risk to human health, as they remain below established safety limits. However, further analysis using the incremental lifetime cancer risk model revealed that certain compounds including PCBs, benzo[a]anthracene and Acephate exceeded acceptable threshold values. Further investigation is necessary due to the ongoing discharge of wastewater into the environment and the limited efficiency of wastewater treatment. © 2025 Elsevier Ltd
+KW  - Coastal contamination
+KW  - GC–MS/MS analysis
+KW  - Hospital wastewater
+KW  - Mytilus galloprovincialis
+KW  - Persistent organic pollutants
+KW  - Posidonia oceanica
+KW  - Benzene
+KW  - Diseases
+KW  - Ethers
+KW  - Marine pollution
+KW  - Patient treatment
+KW  - River pollution
+KW  - Coastal contamination
+KW  - GC/MS/MS
+KW  - GC–MS/MS analyze
+KW  - Hospital wastewater
+KW  - matrix
+KW  - MS/MS analysis
+KW  - Mytilus galloprovincialis
+KW  - Organics
+KW  - Persistent organic pollutant
+KW  - Posidonia oceanica
+KW  - Anthracene
+KW  - pesticide
+KW  - polycyclic aromatic hydrocarbon
+KW  - polychlorinated biphenyl
+KW  - sea water
+KW  - abiotic factor
+KW  - anthropogenic source
+KW  - bioaccumulation
+KW  - biomonitoring
+KW  - biotic factor
+KW  - bivalve
+KW  - coastal zone
+KW  - efficiency measurement
+KW  - effluent
+KW  - health risk
+KW  - hospital sector
+KW  - marine pollution
+KW  - marine sediment
+KW  - organic compound
+KW  - PAH
+KW  - PCB
+KW  - persistent organic pollutant
+KW  - pollution incidence
+KW  - pollution monitoring
+KW  - seagrass
+KW  - seawater
+KW  - wastewater
+KW  - wastewater treatment plant
+KW  - Article
+KW  - flow rate
+KW  - gas chromatography
+KW  - limit of quantitation
+KW  - mass spectrometry
+KW  - organic pollutant
+KW  - pollutant
+KW  - quality control
+KW  - temperature
+KW  - waste water management
+KW  - Alismatales
+KW  - animal
+KW  - chemistry
+KW  - environmental monitoring
+KW  - human
+KW  - Mytilus
+KW  - risk assessment
+KW  - sediment
+KW  - Tunisia
+KW  - water pollutant
+KW  - Mahdia
+KW  - Animals
+KW  - Environmental Monitoring
+KW  - Geologic Sediments
+KW  - Humans
+KW  - Persistent Organic Pollutants
+KW  - Pesticides
+KW  - Polychlorinated Biphenyls
+KW  - Polycyclic Aromatic Hydrocarbons
+KW  - Risk Assessment
+KW  - Seawater
+KW  - Wastewater
+KW  - Water Pollutants, Chemical
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 1
+ER  -
+
+TY  - JOUR
+AU  - Naccache, C.
+AU  - Khemakhem, M.M.
+TI  - Integrated statistical approach to physico-chemical wastewater analysis for sustainable water management in Tunisia
+PY  - 2025
+T2  - Modeling Earth Systems and Environment
+VL  - 11
+IS  - 4
+C7  - 302
+DO  - 10.1007/s40808-025-02500-1
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105008563696&doi=10.1007%2Fs40808-025-02500-1&partnerID=40&md5=f528dd8f665bd6f80cca44efeb023f81
+AB  - Effective management of water resources is essential to mitigating the environmental and health impacts of wastewater discharges. This study presents a novel assessment of physico-chemical parameters in treated and untreated waters from diverse sources in Tunisia. An integrated statistical approach, combining Principal Component Analysis (PCA) and Lasso regression was applied to uncover underlying data patterns and identify the most influential parameters affecting water quality. The results revealed significant spatial variability, with parameters such as COD, BOD₅, and conductivity emerging as key indicators of pollution. In some cases, treated effluents showed unexpectedly high pollutant levels, highlighting inefficiencies in certain treatment processes. The proposed approach enhances understanding of wastewater dynamics and supports informed decision-making for sustainable water resource management. © The Author(s), under exclusive licence to Springer Nature Switzerland AG 2025.
+KW  - PCA
+KW  - Physico-chemical parameters
+KW  - Regression model
+KW  - Untreated wastewater
+KW  - Water pollution management
+KW  - biochemical oxygen demand
+KW  - chemical oxygen demand
+KW  - environmental monitoring
+KW  - multivariate analysis
+KW  - physicochemical property
+KW  - pollution control
+KW  - wastewater treatment
+KW  - water management
+KW  - water pollution
+KW  - water quality
+KW  - Tunisia
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 0
+ER  -
+
+TY  - JOUR
+AU  - Naccache, C.
+AU  - Ibrahim, C.
+AU  - Hassen, A.
+AU  - Khemakhem, M.M.
+TI  - Metagenomics-based analysis of mobile genetic elements and antibiotic/metal resistance genes carried by treated wastewater
+PY  - 2025
+T2  - PeerJ
+VL  - 13
+C7  - e19682
+SP  - 1
+EP  - 31
+DO  - 10.7717/peerj.19682
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-105013518824&doi=10.7717%2Fpeerj.19682&partnerID=40&md5=f6234bd54a3c893b7213bb18e44e33d4
+AB  - Wastewater treatment plants in Tunisia are recognized as key locations for the spread of antibiotic and heavy metal resistance genes among bacteria. Despite the widespread presence of pollutants in these treatment systems, there is still a significant gap in our understanding of resistance dynamics. This study focused on analyzing the bacterial community and resistome-mobilome profiles of the Charguia wastewater treatment plant (WWTP). Using metagenomics sequencing, six samples from the influent, sludge, and effluent were thoroughly examined. Our research findings indicated the prevalence of Proteobacteria and high levels of Bacteroidota, Firmicutes, Campylobacterota, and Patescibacteria. After conducting a species level analysis, we identified important species such as Pseudomonas psychrophila, Pseudomonas fragi, Pseudomonas lundensis, Acinetobacter johnsonii, and Thiothrix unzii linked to antibiotic resistant genes (ARGs) like mdtA and merR1 and heavy metal resistance genes (MRGs), including czcA and cnrA. Our study illustrated the persistence of specific species in the effluent due to the co-occurrence of ARGs/MRGs and mobile genetic elements (MGE). Notably, IncQ and IncP were found to be associated with mdtA, mexR, arsR1, and merR. The conclusions drawn from our research suggest that the WWTP has been potentially effective in reducing multidrug resistance. © Copyright 2025 Naccache et al. Distributed under Creative Commons CC-BY 4.0
+KW  - Antibiotic and metal resistance genes
+KW  - Horizontal transfer
+KW  - Metagenomics
+KW  - Wastewater
+KW  - aminocoumarin derivative
+KW  - anthracycline
+KW  - antibiotic agent
+KW  - tetracycline
+KW  - Acinetobacter johnsonii
+KW  - Article
+KW  - Bacteroidota
+KW  - Campylobacterota
+KW  - DNA extraction
+KW  - Firmicutes
+KW  - gene transfer
+KW  - metagenomics
+KW  - metal resistance gene
+KW  - microbial community
+KW  - minimum inhibitory concentration
+KW  - mobile genetic element
+KW  - molecular biology
+KW  - multilocus sequence typing
+KW  - nonhuman
+KW  - Patescibacteria
+KW  - phylogeny
+KW  - prevalence
+KW  - Proteobacteria
+KW  - Pseudomonas fragi
+KW  - Pseudomonas lundensis
+KW  - Pseudomonas psychrophila
+KW  - sequence analysis
+KW  - sludge
+KW  - waste water management
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 0
+ER  -
+
+TY  - JOUR
+AU  - Alitane, A.
+AU  - Essahlaoui, A.
+AU  - Yimer, E.A.
+AU  - Ousmana, H.
+AU  - Essahlaoui, N.
+AU  - Oumou, A.
+AU  - Hmaidi, A.E.
+AU  - Benyoussef, S.
+AU  - van Griensven, A.
+TI  - Hydrogeochemical characterization and statistical approach to assess the quality of the spring water in the Meknes-El Hajeb region, Morocco
+PY  - 2024
+T2  - Modeling Earth Systems and Environment
+VL  - 10
+IS  - 5
+SP  - 6293
+EP  - 6308
+DO  - 10.1007/s40808-024-02109-w
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85202601220&doi=10.1007%2Fs40808-024-02109-w&partnerID=40&md5=7fb489143c1b846226fe9beeb829bbcf
+AB  - Water resources in the Meknes-El Hajeb region are under stress because of the agricultural practices, domestic and industrial wastewater, which are the primary sources of pollution in the study area. Consuming contaminated water poses significant public health risks and is a serious problem in rural areas. This research project aims to assess water quality for drinking and irrigation purposes by using Water Quality Index (WQI) and Irrigation Water Quality Parameters (IWQP). Water samples were collected from twelve unprotected springs in the research area to evaluate their quality in two sampling campaigns during Wet and Dry seasons, 2022. The WQI was ranged from 46.13 to 128.54 during the wet season and 49.87 to 189.55 during the dry season. It is illustrates that 75% of the monitored stations exhibited good quality, while 17% showed poor quality during the wet season. On the other hand, 58% demonstrated good quality and 33% exhibited poor quality during the dry season. Additionally, 8% of the water analyzed corresponded to excellent quality for both seasons. The spring water's suitability for irrigation uses has been verified using the IWQP, which indicates that all the spring water was suitable for irrigation. Principal Component Analysis (PCA) was applied to evaluate the effective loading of the spring water. The present study revealed that the major hydrochemical facies identified were the calcium-magnesium-bicarbonate type (CaMgHCO₃) and calcium-magnesium-chloride type (CaMgCl) in the most of water springs, which explains the significant presence of the carbonate minerals in the region. According to the Wilcox classification, the springs waters were classified as good (C<inf>3</inf>S<inf>1</inf>) to excellent (C<inf>2</inf>S<inf>1</inf>) categories, indicating their suitability for irrigation use in both periods. This project will provide a better understanding the spring hydrochemical and suggest that the WQI and IWQP may be an effective technique for decision-makers concerned with managing the sustainability of water resources. © The Author(s), under exclusive licence to Springer Nature Switzerland AG 2024.
+KW  - Hydrochemical
+KW  - IWQP
+KW  - Meknes-El Hajeb region
+KW  - Springs water
+KW  - Statistical analysis
+KW  - WOI
+KW  - agricultural practice
+KW  - drinking water
+KW  - hydrogeochemistry
+KW  - statistical analysis
+KW  - wastewater treatment
+KW  - water quality
+KW  - El Hajeb
+KW  - Fes-Meknes
+KW  - Meknes
+KW  - Morocco
+KW  - Sfax [Tunisia]
+KW  - Tunisia
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 7
+ER  -
+
+TY  - JOUR
+AU  - Othman, I.
+AU  - Bisseux, M.
+AU  - Helmi, A.
+AU  - Hamdi, R.
+AU  - Nahdi, I.
+AU  - Slama, I.
+AU  - Mastouri, M.
+AU  - Bailly, J.L.
+AU  - Aouni, M.
+TI  - Tracking SARS-CoV-2 and its variants in wastewater in Tunisia
+PY  - 2024
+T2  - Journal of Water and Health
+VL  - 22
+IS  - 8
+SP  - 1347
+EP  - 1356
+DO  - 10.2166/wh.2024.377
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85203292652&doi=10.2166%2Fwh.2024.377&partnerID=40&md5=3c085b8aa61af8f59570810d2c337751
+AB  - Wastewater-based genomic surveillance can improve community prevalence estimates and identify emerging variants of pathogens. Wastewater influents and treated effluents from six wastewater treatment plants (WWTPs) in Tunisia were analyzed between December 2021 and July 2022. Wastewater samples were analyzed with reverse transcription solid digital PCR (RT-sdPCR) and whole-genome sequencing to determine the amount of SARS-CoV-2 RNA and assign SARS-CoV-2 lineages. The virus variants detected in wastewater samples were compared with COVID-19 prevalence data. The quantitative results in wastewater influents revealed that viral RNA concentrations at the treatment plants corroborate with locally reported clinical cases and show an increase before the increment of clinically diagnosed new COVID-19 cases between April and July 2022. Delta and Omicron variants were identified in the Tunisian wastewater. Interestingly, the presence of variant BA.5 was detected in samples prior to its inclusion as a variant of concern (VOC) by the Tunisian National Health Authorities. SARS-CoV-2 was detected in wastewater effluents, indicating that the wastewater treatment techniques used in the majority of Tunisian WWTPs are inefficient in removing the virus traces. This study reports the first identification of SARS-CoV-2 VOCs in Tunisian wastewater samples. © 2024 The Authors.
+KW  - COVID-19
+KW  - SARS-COV-2
+KW  - Tunisia
+KW  - variant of concern (VOC)
+KW  - wastewater
+KW  - wastewater treatment plants (WWTPs)
+KW  - complementary DNA
+KW  - coronavirus nucleocapsid protein
+KW  - virus RNA
+KW  - COVID-19
+KW  - genomics
+KW  - pathogen
+KW  - RNA
+KW  - virus
+KW  - wastewater treatment plant
+KW  - Article
+KW  - controlled study
+KW  - coronavirus disease 2019
+KW  - digital polymerase chain reaction
+KW  - DNA synthesis
+KW  - nonhuman
+KW  - prevalence
+KW  - quantitative analysis
+KW  - reverse transcription polymerase chain reaction
+KW  - RNA extraction
+KW  - RNA sequencing
+KW  - SARS-CoV-2 (lineage BA.5)
+KW  - SARS-CoV-2 Delta
+KW  - SARS-CoV-2 Omicron
+KW  - Severe acute respiratory syndrome coronavirus 2
+KW  - Tunisia
+KW  - variant of concern
+KW  - virus concentration
+KW  - virus load
+KW  - waste water treatment plant
+KW  - wastewater
+KW  - water monitoring
+KW  - water sampling
+KW  - whole genome sequencing
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 1
+ER  -
+
+TY  - JOUR
+AU  - Mahmoudi, A.
+AU  - Hannachi, C.
+AU  - M’Hiri, F.
+AU  - Hamrouni, B.
+TI  - Performances of constructed wetland system to treat whey and dairy wastewater during a macrophytes life cycle
+PY  - 2024
+T2  - Desalination and Water Treatment
+VL  - 318
+C7  - 100364
+DO  - 10.1016/j.dwt.2024.100364
+UR  - https://www.scopus.com/inward/record.uri?eid=2-s2.0-85192967535&doi=10.1016%2Fj.dwt.2024.100364&partnerID=40&md5=688c099c9d07fd8f15939d7b20d15e80
+AB  - Constructed wetlands system (CWs) have been proposed as an economical, efficient and sustainable wastewater treatment technology. The aim of this paper was to provide the first published data on the efficiency of CWs for dairy wastewater treatment in Tunisia. In most CWs, good organic, total suspended solids (TSS) and nutrient removal was measured. In order to evaluate the efficiency of this process, hybrid small-scale wetland system was designed containing three horizontal subsurface flow (HSSF) and one free water surface flow (FWS). A mixture of Reeds (Phragmites australis), Cattails (Typha latifolia), and Papyrus (Cyperus papyrus) was planted. Several water quality parameters in both raw and treated wastewaters were monitored during the macrophytes life cycle. The average influent properties for 20 % of whey are: TSS (3040 mg/L), COD (5060 mg O<inf>2</inf>/L), BOD<inf>5</inf> (30<inf>2</inf>0 mg O<inf>2</inf>/L), TKN (79 mg N/L) and TP (32,2 mg P/L). Removal efficiencies of 99.6 % for TSS, 80 % for COD, 97 % for BOD<inf>5</inf>, 90.4 % for TKN and 99.6 % for TP were observed. The results reveal temporal variations in system performance according to macrophyte growth rates. Reeds, Cattails and Papyrus start their life cycle at the beginning of the winter and continue growing in summer. The effluent pH, TSS, COD,BOD<inf>5</inf>, TKN and TP concentrations were in compliance with both irrigation reuse and discharge regulations. © 2024 The Authors
+KW  - Cattail
+KW  - Hybrid constructed wetland
+KW  - Organic matter
+KW  - Papyrus
+KW  - Reed
+KW  - Removal efficiency
+KW  - concentration (composition)
+KW  - constructed wetland
+KW  - life cycle analysis
+KW  - macrophyte
+KW  - organic matter
+KW  - wastewater treatment
+M3  - Article
+DB  - Scopus
+N1  - Export Date: 03 March 2026; Cited By: 13
+ER  -
+
